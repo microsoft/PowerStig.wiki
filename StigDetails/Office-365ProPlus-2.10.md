@@ -1,11 +1,11 @@
-# [MS Office 365 ProPlus STIG, Version 2.8](https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.8)
+# [MS Office 365 ProPlus STIG, Version 2.10](https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.10)
 
 **Title:** Microsoft Office 365 ProPlus Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 8 Benchmark Date: 26 Jan 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_Office_365_ProPlus_STIG_V2R8_Manual-xccdf.xml  
-**Created:** 2/3/2023  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Release:** Release: 10 Benchmark Date: 10 Aug 2023 3.4.1.22916 1.10.0  
+**FileName:** U_MS_Office_365_ProPlus_STIG_V2R10_Manual-xccdf.xml  
+**Created:** 8/15/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
 **Total Stig Rule Coverage:** **129** of **142** rules are automated; **91%**
 
 * **High (CAT I):** **0** of **0** rules are automated

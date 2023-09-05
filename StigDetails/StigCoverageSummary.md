@@ -1,4 +1,4 @@
-# PowerSTIG Technology Coverage : Module Version 4.17.0
+# PowerSTIG Technology Coverage : Module Version 4.18.0
 
 A Summary of Technology Coverage for **PowerSTIG** is listed below, for more detailed rule coverage, follow the technology specific link:
 
@@ -287,20 +287,6 @@ following address: disa.stig_spt@mail.mil.
 * **Medium (CAT II):** **53** of **92** rules are automated
 * **Low (CAT III):** **0** of **0** rules are automated
 
-## [MS Edge STIG, Version 1.5](https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.5)
-
-**Title:** Microsoft Edge Security Technical Implementation Guide  
-**Version:** 1  
-**Release:** Release: 5 Benchmark Date: 27 Jul 2022 3.3.0.27375 1.10.0  
-**FileName:** U_MS_Edge_V1R5_STIG_Manual-xccdf.xml  
-**Created:** 8/24/2022  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **51** of **56** rules are automated; **91%**
-
-* **High (CAT I):** **1** of **2** rules are automated
-* **Medium (CAT II):** **45** of **48** rules are automated
-* **Low (CAT III):** **5** of **6** rules are automated
-
 ## [MS Edge STIG, Version 1.6](https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.6)
 
 **Title:** Microsoft Edge Security Technical Implementation Guide  
@@ -315,14 +301,28 @@ following address: disa.stig_spt@mail.mil.
 * **Medium (CAT II):** **44** of **44** rules are automated
 * **Low (CAT III):** **6** of **10** rules are automated
 
-## [MS Office 365 ProPlus STIG, Version 2.8](https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.8)
+## [MS Edge STIG, Version 1.7](https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.7)
+
+**Title:** Microsoft Edge Security Technical Implementation Guide  
+**Version:** 1  
+**Release:** Release: 7 Benchmark Date: 26 Jul 2023 3.4.0.34222 1.10.0  
+**FileName:** U_MS_Edge_V1R7_STIG_Manual-xccdf.xml  
+**Created:** 8/28/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **51** of **56** rules are automated; **91%**
+
+* **High (CAT I):** **1** of **2** rules are automated
+* **Medium (CAT II):** **44** of **44** rules are automated
+* **Low (CAT III):** **6** of **10** rules are automated
+
+## [MS Office 365 ProPlus STIG, Version 2.10](https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.10)
 
 **Title:** Microsoft Office 365 ProPlus Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 8 Benchmark Date: 26 Jan 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_Office_365_ProPlus_STIG_V2R8_Manual-xccdf.xml  
-**Created:** 2/3/2023  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Release:** Release: 10 Benchmark Date: 10 Aug 2023 3.4.1.22916 1.10.0  
+**FileName:** U_MS_Office_365_ProPlus_STIG_V2R10_Manual-xccdf.xml  
+**Created:** 8/15/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
 **Total Stig Rule Coverage:** **129** of **142** rules are automated; **91%**
 
 * **High (CAT I):** **0** of **0** rules are automated
@@ -595,20 +595,6 @@ following address: disa.stig_spt@mail.mil.
 * **Medium (CAT II):** **18** of **23** rules are automated
 * **Low (CAT III):** **2** of **2** rules are automated
 
-## [RHEL 7 STIG, Version 3.10](https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.10)
-
-**Title:** Red Hat Enterprise Linux 7 Security Technical Implementation Guide  
-**Version:** 3  
-**Release:** Release: 10 Benchmark Date: 26 Jan 2023 3.4.0.34222 1.10.0  
-**FileName:** U_RHEL_7_STIG_V3R10_Manual-xccdf.xml  
-**Created:** 3/6/2023  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **165** of **272** rules are automated; **61%**
-
-* **High (CAT I):** **10** of **26** rules are automated
-* **Medium (CAT II):** **152** of **233** rules are automated
-* **Low (CAT III):** **3** of **13** rules are automated
-
 ## [RHEL 7 STIG, Version 3.11](https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.11)
 
 **Title:** Red Hat Enterprise Linux 7 Security Technical Implementation Guide  
@@ -616,6 +602,20 @@ following address: disa.stig_spt@mail.mil.
 **Release:** Release: 11 Benchmark Date: 27 Apr 2023 3.4.0.34222 1.10.0  
 **FileName:** U_RHEL_7_STIG_V3R11_Manual-xccdf.xml  
 **Created:** 6/15/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **166** of **275** rules are automated; **60%**
+
+* **High (CAT I):** **10** of **26** rules are automated
+* **Medium (CAT II):** **153** of **236** rules are automated
+* **Low (CAT III):** **3** of **13** rules are automated
+
+## [RHEL 7 STIG, Version 3.12](https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.12)
+
+**Title:** Red Hat Enterprise Linux 7 Security Technical Implementation Guide  
+**Version:** 3  
+**Release:** Release: 12 Benchmark Date: 26 Jul 2023 3.4.0.34222 1.10.0  
+**FileName:** U_RHEL_7_STIG_V3R12_Manual-xccdf.xml  
+**Created:** 8/28/2023  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
 **Total Stig Rule Coverage:** **166** of **275** rules are automated; **60%**
 
@@ -679,18 +679,18 @@ following address: disa.stig_spt@mail.mil.
 * **Medium (CAT II):** **51** of **138** rules are automated
 * **Low (CAT III):** **1** of **9** rules are automated
 
-## [MS SQL Server 2016 Instance STIG, Version 2.8](https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.8)
+## [MS SQL Server 2016 Instance STIG, Version 2.10](https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.10)
 
 **Title:** MS SQL Server 2016 Instance Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 8 Benchmark Date: 27 Oct 2022 3.4.0.34222 1.10.0  
-**FileName:** U_MS_SQL_Server_2016_Instance_STIG_V2R8_Manual-xccdf.xml  
-**Created:** 11/29/2022  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **77** of **136** rules are automated; **57%**
+**Release:** Release: 10 Benchmark Date: 27 Jul 2023 3.4.0.34222 1.10.0  
+**FileName:** U_MS_SQL_Server_2016_Instance_STIG_V2R10_Manual-xccdf.xml  
+**Created:** 8/15/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **67** of **124** rules are automated; **54%**
 
 * **High (CAT I):** **26** of **34** rules are automated
-* **Medium (CAT II):** **51** of **100** rules are automated
+* **Medium (CAT II):** **41** of **88** rules are automated
 * **Low (CAT III):** **0** of **2** rules are automated
 
 ## [MS SQL Server 2016 Instance STIG, Version 2.9](https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.9)

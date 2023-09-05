@@ -56,9 +56,9 @@
   * [InternetExplorer-11-2.1][InternetExplorer1121]
   * [InternetExplorer-11-2.2][InternetExplorer1122]
   * [McAfee-8.8-VirusScan-5.16][McAfee88VirusScan516]
-  * [MS-Edge-1.5][MSEdge15]
   * [MS-Edge-1.6][MSEdge16]
-  * [Office-365ProPlus-2.8][Office365ProPlus28]
+  * [MS-Edge-1.7][MSEdge17]
+  * [Office-365ProPlus-2.10][Office365ProPlus210]
   * [Office-365ProPlus-2.9][Office365ProPlus29]
   * [Office-Excel2013-1.7][OfficeExcel201317]
   * [Office-Excel2016-1.2][OfficeExcel201612]
@@ -78,13 +78,13 @@
   * [Office-Word2016-1.1][OfficeWord201611]
   * [OracleJRE-8-1.5][OracleJRE815]
   * [OracleJRE-8-2.1][OracleJRE821]
-  * [RHEL-7-3.10][RHEL7310]
   * [RHEL-7-3.11][RHEL7311]
+  * [RHEL-7-3.12][RHEL7312]
   * [SqlServer-2012-Database-1.19][SqlServer2012Database119]
   * [SqlServer-2012-Database-1.20][SqlServer2012Database120]
   * [SqlServer-2012-Instance-1.19][SqlServer2012Instance119]
   * [SqlServer-2012-Instance-1.20][SqlServer2012Instance120]
-  * [SqlServer-2016-Instance-2.8][SqlServer2016Instance28]
+  * [SqlServer-2016-Instance-2.10][SqlServer2016Instance210]
   * [SqlServer-2016-Instance-2.9][SqlServer2016Instance29]
   * [Ubuntu-18.04-2.10][Ubuntu1804210]
   * [Ubuntu-18.04-2.11][Ubuntu1804211]
@@ -172,9 +172,9 @@
 [InternetExplorer1121]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.1
 [InternetExplorer1122]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.2
 [McAfee88VirusScan516]: https://github.com/Microsoft/PowerStig/wiki/McAfee-8.8-VirusScan-5.16
-[MSEdge15]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.5
 [MSEdge16]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.6
-[Office365ProPlus28]: https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.8
+[MSEdge17]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.7
+[Office365ProPlus210]: https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.10
 [Office365ProPlus29]: https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.9
 [OfficeExcel201317]: https://github.com/Microsoft/PowerStig/wiki/Office-Excel2013-1.7
 [OfficeExcel201612]: https://github.com/Microsoft/PowerStig/wiki/Office-Excel2016-1.2
@@ -194,13 +194,13 @@
 [OfficeWord201611]: https://github.com/Microsoft/PowerStig/wiki/Office-Word2016-1.1
 [OracleJRE815]: https://github.com/Microsoft/PowerStig/wiki/OracleJRE-8-1.5
 [OracleJRE821]: https://github.com/Microsoft/PowerStig/wiki/OracleJRE-8-2.1
-[RHEL7310]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.10
 [RHEL7311]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.11
+[RHEL7312]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.12
 [SqlServer2012Database119]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Database-1.19
 [SqlServer2012Database120]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Database-1.20
 [SqlServer2012Instance119]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Instance-1.19
 [SqlServer2012Instance120]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Instance-1.20
-[SqlServer2016Instance28]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.8
+[SqlServer2016Instance210]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.10
 [SqlServer2016Instance29]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.9
 [Ubuntu1804210]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.10
 [Ubuntu1804211]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.11

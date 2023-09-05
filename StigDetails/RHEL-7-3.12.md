@@ -1,15 +1,15 @@
-# [RHEL 7 STIG, Version 3.10](https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.10)
+# [RHEL 7 STIG, Version 3.12](https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.12)
 
 **Title:** Red Hat Enterprise Linux 7 Security Technical Implementation Guide  
 **Version:** 3  
-**Release:** Release: 10 Benchmark Date: 26 Jan 2023 3.4.0.34222 1.10.0  
-**FileName:** U_RHEL_7_STIG_V3R10_Manual-xccdf.xml  
-**Created:** 3/6/2023  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **165** of **272** rules are automated; **61%**
+**Release:** Release: 12 Benchmark Date: 26 Jul 2023 3.4.0.34222 1.10.0  
+**FileName:** U_RHEL_7_STIG_V3R12_Manual-xccdf.xml  
+**Created:** 8/28/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **166** of **275** rules are automated; **60%**
 
 * **High (CAT I):** **10** of **26** rules are automated
-* **Medium (CAT II):** **152** of **233** rules are automated
+* **Medium (CAT II):** **153** of **236** rules are automated
 * **Low (CAT III):** **3** of **13** rules are automated
 
 ## Automated Rules
@@ -141,6 +141,7 @@
 | V-244557 | Medium | nxFileLineRule | nxFileLine |  |
 | V-244558 | Medium | nxFileLineRule | nxFileLine |  |
 | V-255925 | Medium | nxFileLineRule | nxFileLine |  |
+| V-256969 | Medium | nxFileLineRule | nxFileLine |  |
 | V-204395 | Medium | nxFileRule | nxFile |  |
 | V-204399.a | Medium | nxFileRule | nxFile |  |
 | V-204449.a | Medium | nxFileRule | nxFile |  |
@@ -293,3 +294,5 @@
 | V-251705 | Medium | ManualRule |
 | V-254523 | Medium | ManualRule |
 | V-255928 | Medium | ManualRule |
+| V-256968 | Medium | ManualRule |
+| V-256970 | Medium | ManualRule |
