@@ -98,6 +98,48 @@ configuration Example
 Example
 ```
 
+### Apply Override to Organizational Settings
+
+```Powershell
+<#
+    Provide an ovverride for the default or blank values in the organizational settings file
+#>
+
+configuration Example
+{
+    param
+    (
+        [parameter()]
+        [string]
+        $NodeName = 'localhost'
+    )
+
+    Import-DscResource -ModuleName PowerStig
+
+    Node $NodeName
+    {
+        WindowsServer BaseLine
+        {
+            OsVersion   = '2012R2'
+            OsRole      = 'MS'
+            StigVersion = '2.12'
+            DomainName  = 'sample.test'
+            ForestName  = 'sample.test'
+            OrgSettings =  @{
+                'V-205909' = @{
+                    OptionValue = 'xAdmin'
+                    }
+                    'V-205910' = @{
+                        OptionValue = 'Disabled_Guest'
+                    }
+            }
+        }
+    }
+}
+
+Example
+```
+
 ### Apply the Windows Server STIG to a node, but override the default organizational settings with a local file
 
 ```PowerShell
