@@ -1,11 +1,11 @@
-# [CAN Ubuntu 18-04 STIG, Version 2.10](https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.10)
+# [CAN Ubuntu 18-04 STIG, Version 2.12](https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.12)
 
 **Title:** Canonical Ubuntu 18.04 LTS Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 10 Benchmark Date: 26 Jan 2023 3.4.0.34222 1.10.0  
-**FileName:** U_CAN_Ubuntu_18-04_LTS_STIG_V2R10_Manual-xccdf.xml  
-**Created:** 3/6/2023  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Release:** Release: 12 Benchmark Date: 25 Oct 2023 3.4.1.22916 1.10.0  
+**FileName:** U_CAN_Ubuntu_18-04_LTS_STIG_V2R12_Manual-xccdf.xml  
+**Created:** 11/20/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
 **Total Stig Rule Coverage:** **130** of **212** rules are automated; **61%**
 
 * **High (CAT I):** **8** of **17** rules are automated

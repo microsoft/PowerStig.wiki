@@ -1,15 +1,15 @@
-# [Windows Server 2019 MS STIG, Version 2.6](https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-MS-2.6)
+# [Windows Server 2019 MS STIG, Version 2.8](https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-MS-2.8)
 
 **Title:** Microsoft Windows Server 2019 Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 6 Benchmark Date: 11 May 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_Windows_Server_2019_MS_STIG_V2R6_Manual-xccdf.xml  
-**Created:** 5/16/2023  
+**Release:** Release: 8 Benchmark Date: 09 Nov 2023 3.4.1.22916 1.10.0  
+**FileName:** U_MS_Windows_Server_2019_MS_STIG_V2R8_Manual-xccdf.xml  
+**Created:** 12/22/2023  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **207** of **239** rules are automated; **87%**
+**Total Stig Rule Coverage:** **209** of **241** rules are automated; **87%**
 
 * **High (CAT I):** **21** of **24** rules are automated
-* **Medium (CAT II):** **177** of **202** rules are automated
+* **Medium (CAT II):** **179** of **204** rules are automated
 * **Low (CAT III):** **9** of **13** rules are automated
 
 ## Automated Rules
@@ -175,9 +175,11 @@
 | V-205925 | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-236001.a | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-236001.b | Medium | RegistryRule | RegistryPolicyFile |  |
+| V-257503 | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-205648.a | Medium | RootCertificateRule | CertificateDSC |  |
 | V-205648.b | Medium | RootCertificateRule | CertificateDSC |  |
 | V-205648.c | Medium | RootCertificateRule | CertificateDSC |  |
+| V-205648.d | Medium | RootCertificateRule | CertificateDSC |  |
 | V-205649 | Medium | RootCertificateRule | CertificateDSC |  |
 | V-205650 | Medium | RootCertificateRule | CertificateDSC |  |
 | V-205913 | High | SecurityOptionRule | SecurityOption |  |

@@ -4,7 +4,7 @@
 **Version:** 2  
 **Release:** Release: 8 Benchmark Date: 26 Jan 2023 3.4.0.34222 1.10.0  
 **FileName:** U_Google_Chrome_STIG_V2R8_Manual-xccdf.xml  
-**Created:** 2/10/2023  
+**Created:** 9/15/2023  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
 **Total Stig Rule Coverage:** **42** of **43** rules are automated; **98%**
 

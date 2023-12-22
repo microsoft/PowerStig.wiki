@@ -1,15 +1,15 @@
-# [MS Windows Server 2022 MS STIG, Version 1.1](https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-1.1)
+# [MS Windows Server 2022 MS STIG, Version 1.4](https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-1.4)
 
 **Title:** Microsoft Windows Server 2022 Security Technical Implementation Guide  
 **Version:** 1  
-**Release:** Release: 1 Benchmark Date: 09 Sep 2022 3.4.0.34222 1.10.0  
-**FileName:** U_MS_Windows_Server_2022_MS_STIG_V1R1_Manual-xccdf.xml  
-**Created:** 3/8/2023  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **210** of **242** rules are automated; **87%**
+**Release:** Release: 4 Benchmark Date: 09 Nov 2023 3.4.1.22916 1.10.0  
+**FileName:** U_MS_Windows_Server_2022_MS_STIG_V1R4_Manual-xccdf.xml  
+**Created:** 12/22/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **207** of **239** rules are automated; **87%**
 
 * **High (CAT I):** **19** of **21** rules are automated
-* **Medium (CAT II):** **182** of **210** rules are automated
+* **Medium (CAT II):** **179** of **207** rules are automated
 * **Low (CAT III):** **9** of **11** rules are automated
 
 ## Automated Rules
@@ -33,7 +33,6 @@
 | V-254305 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254306 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254307 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
-| V-254308 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254309 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254310 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254311 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
@@ -179,10 +178,8 @@
 | V-254442.b | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254442.c | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254442.d | Medium | RootCertificateRule | CertificateDSC |  |
-| V-254443.a | Medium | RootCertificateRule | CertificateDSC |  |
-| V-254443.b | Medium | RootCertificateRule | CertificateDSC |  |
-| V-254444.a | Medium | RootCertificateRule | CertificateDSC |  |
-| V-254444.b | Medium | RootCertificateRule | CertificateDSC |  |
+| V-254443 | Medium | RootCertificateRule | CertificateDSC |  |
+| V-254444 | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254465 | High | SecurityOptionRule | SecurityOption |  |
 | V-254445 | Medium | SecurityOptionRule | SecurityOption |  |
 | V-254447 | Medium | SecurityOptionRule | SecurityOption |  |

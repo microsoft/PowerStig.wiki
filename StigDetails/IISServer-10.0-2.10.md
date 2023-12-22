@@ -1,15 +1,15 @@
-# [IIS 10-0 Server STIG, Version 2.8](https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-2.8)
+# [IIS 10-0 Server STIG, Version 2.10](https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-2.10)
 
 **Title:** Microsoft IIS 10.0 Server Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 8 Benchmark Date: 26 Jan 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_IIS_10-0_Server_STIG_V2R8_Manual-xccdf.xml  
-**Created:** 2/14/2023  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **31** of **62** rules are automated; **50%**
+**Release:** Release: 10 Benchmark Date: 25 Oct 2023 3.4.1.22916 1.10.0  
+**FileName:** U_MS_IIS_10-0_Server_STIG_V2R10_Manual-xccdf.xml  
+**Created:** 11/20/2023  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **30** of **59** rules are automated; **51%**
 
-* **High (CAT I):** **9** of **13** rules are automated
-* **Medium (CAT II):** **21** of **46** rules are automated
+* **High (CAT I):** **9** of **12** rules are automated
+* **Medium (CAT II):** **20** of **44** rules are automated
 * **Low (CAT III):** **1** of **3** rules are automated
 
 ## Automated Rules
@@ -37,8 +37,7 @@
 | V-218821.i | High | RegistryRule | Registry |  |
 | V-241788 | Low | RegistryRule | Registry |  |
 | V-218804 | Medium | WebConfigurationPropertyRule | xWebConfigKeyValue |  |
-| V-218805.a | Medium | WebConfigurationPropertyRule | xWebConfigKeyValue |  |
-| V-218805.b | Medium | WebConfigurationPropertyRule | None | V-218804 |
+| V-218805.a | Medium | WebConfigurationPropertyRule | None | V-218804 |
 | V-218807.a | Medium | WebConfigurationPropertyRule | xWebConfigKeyValue |  |
 | V-218807.b | Medium | WebConfigurationPropertyRule | xWebConfigKeyValue |  |
 | V-218808 | Medium | WebConfigurationPropertyRule | xWebConfigKeyValue |  |
@@ -52,13 +51,11 @@
 
 | StigRuleId | Severity | RuleType |
 | :---- | :---- | :---- |
-| V-218784 | Medium | DocumentRule |
 | V-218792 | Medium | DocumentRule |
 | V-218793 | Medium | DocumentRule |
 | V-218802 | High | DocumentRule |
 | V-218806 | Medium | DocumentRule |
 | V-218809 | Medium | DocumentRule |
-| V-218811 | High | DocumentRule |
 | V-218813 | Medium | DocumentRule |
 | V-218815 | Medium | DocumentRule |
 | V-218816 | Medium | DocumentRule |
