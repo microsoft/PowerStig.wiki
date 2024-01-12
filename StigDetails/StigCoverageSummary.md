@@ -1,4 +1,4 @@
-# PowerSTIG Technology Coverage : Module Version 4.19.0
+# PowerSTIG Technology Coverage : Module Version 4.20.0
 
 A Summary of Technology Coverage for **PowerSTIG** is listed below, for more detailed rule coverage, follow the technology specific link:
 
@@ -77,20 +77,6 @@ following address: disa.stig_spt@mail.mil.
 * **Medium (CAT II):** **6** of **16** rules are automated
 * **Low (CAT III):** **0** of **2** rules are automated
 
-## [Mozilla Firefox STIG, Version 5.1](https://github.com/Microsoft/PowerStig/wiki/FireFox-All-5.1)
-
-**Title:** Mozilla Firefox Security Technical Implementation Guide  
-**Version:** 5  
-**Release:** Release: 1 Benchmark Date: 22 Jan 2021 3.2.1.41666 1.10.0  
-**FileName:** U_Mozilla_Firefox_V5R1_Manual-xccdf.xml  
-**Created:** 2/1/2021  
-**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DoD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **24** of **28** rules are automated; **86%**
-
-* **High (CAT I):** **0** of **1** rules are automated
-* **Medium (CAT II):** **23** of **26** rules are automated
-* **Low (CAT III):** **1** of **1** rules are automated
-
 ## [Mozilla Firefox STIG, Version 5.2](https://github.com/Microsoft/PowerStig/wiki/FireFox-All-5.2)
 
 **Title:** Mozilla Firefox Security Technical Implementation Guide  
@@ -104,6 +90,20 @@ following address: disa.stig_spt@mail.mil.
 * **High (CAT I):** **0** of **1** rules are automated
 * **Medium (CAT II):** **23** of **26** rules are automated
 * **Low (CAT III):** **1** of **1** rules are automated
+
+## [MOZ Firefox STIG, Version 6.5](https://github.com/Microsoft/PowerStig/wiki/FireFox-All-6.5)
+
+**Title:** Mozilla Firefox Security Technical Implementation Guide  
+**Version:** 6  
+**Release:** Release: 5 Benchmark Date: 26 Jul 2023 3.4.0.34222 1.10.0  
+**FileName:** U_MOZ_Firefox_STIG_V6R5_Manual-xccdf.xml  
+**Created:** 1/10/2024  
+**Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **43** of **51** rules are automated; **84%**
+
+* **High (CAT I):** **1** of **2** rules are automated
+* **Medium (CAT II):** **40** of **47** rules are automated
+* **Low (CAT III):** **2** of **2** rules are automated
 
 ## [Google Chrome Current Windows, Version 2.7](https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.7)
 
@@ -343,6 +343,20 @@ following address: disa.stig_spt@mail.mil.
 * **Medium (CAT II):** **129** of **142** rules are automated
 * **Low (CAT III):** **0** of **0** rules are automated
 
+## [Microsoft Access 2016, Version 1.1](https://github.com/Microsoft/PowerStig/wiki/Office-Access2016-1.1)
+
+**Title:** Microsoft Access 2016 Security Technical Implementation Guide  
+**Version:** 1  
+**Release:** Release: 1 Benchmark Date: 14 Nov 2016  
+**FileName:** U_Microsoft_Access_2016_STIG_V1R1_Manual-xccdf.xml  
+**Created:** 1/10/2024  
+**Description:** The Microsoft Access 2016 Security Technical Implementation Guide (STIG) is published as a tool to improve the security of Department of Defense (DoD) information systems. Comments or proposed revisions to this document should be sent via e-mail to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **16** of **16** rules are automated; **100%**
+
+* **High (CAT I):** **0** of **0** rules are automated
+* **Medium (CAT II):** **16** of **16** rules are automated
+* **Low (CAT III):** **0** of **0** rules are automated
+
 ## [Microsoft Excel 2013, Version 1.7](https://github.com/Microsoft/PowerStig/wiki/Office-Excel2013-1.7)
 
 **Title:** Microsoft Excel 2013 STIG  
@@ -369,6 +383,20 @@ following address: disa.stig_spt@mail.mil.
 
 * **High (CAT I):** **0** of **0** rules are automated
 * **Medium (CAT II):** **42** of **42** rules are automated
+* **Low (CAT III):** **0** of **0** rules are automated
+
+## [Microsoft OneNote 2016, Version 1.2](https://github.com/Microsoft/PowerStig/wiki/Office-OneNote2016-1.2)
+
+**Title:** Microsoft OneNote 2016 Security Technical Implementation Guide  
+**Version:** 1  
+**Release:** Release: 2 Benchmark Date: 19 Jan 2017  
+**FileName:** U_Microsoft_OneNote_2016_STIG_V1R2_Manual-xccdf.xml  
+**Created:** 1/10/2024  
+**Description:** The Microsoft OneNote 2016 Security Technical Implementation Guide (STIG) is published as a tool to improve the security of Department of Defense (DoD) information systems.  Comments or proposed revisions to this document should be sent via e-mail to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **10** of **10** rules are automated; **100%**
+
+* **High (CAT I):** **0** of **0** rules are automated
+* **Medium (CAT II):** **10** of **10** rules are automated
 * **Low (CAT III):** **0** of **0** rules are automated
 
 ## [Microsoft Outlook 2013, Version 1.12](https://github.com/Microsoft/PowerStig/wiki/Office-Outlook2013-1.12)
@@ -467,6 +495,20 @@ following address: disa.stig_spt@mail.mil.
 
 * **High (CAT I):** **0** of **0** rules are automated
 * **Medium (CAT II):** **15** of **15** rules are automated
+* **Low (CAT III):** **0** of **0** rules are automated
+
+## [Microsoft Skype for Business 2016, Version 1.1](https://github.com/Microsoft/PowerStig/wiki/Office-Skype2016-1.1)
+
+**Title:** Microsoft Skype for Business 2016 Security Technical Implementation Guide  
+**Version:** 1  
+**Release:** Release: 1 Benchmark Date: 14 Nov 2016  
+**FileName:** U_Microsoft_Skype_for_Business_2016_STIG_V1R1_Manual-xccdf.xml  
+**Created:** 1/10/2024  
+**Description:** The Microsoft Skype for Business 2016 Security Technical Implementation Guide (STIG) is published as a tool to improve the security of Department of Defense (DoD) information systems.  Comments or proposed revisions to this document should be sent via e-mail to the following address: disa.stig_spt@mail.mil.  
+**Total Stig Rule Coverage:** **3** of **3** rules are automated; **100%**
+
+* **High (CAT I):** **0** of **0** rules are automated
+* **Medium (CAT II):** **3** of **3** rules are automated
 * **Low (CAT III):** **0** of **0** rules are automated
 
 ## [Microsoft Office System 2013, Version 1.9](https://github.com/Microsoft/PowerStig/wiki/Office-System2013-1.9)
