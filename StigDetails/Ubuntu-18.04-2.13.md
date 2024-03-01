@@ -1,15 +1,15 @@
-# [CAN Ubuntu 18-04 STIG, Version 2.11](https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.11)
+# [CAN Ubuntu 18-04 STIG, Version 2.13](https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.13)
 
 **Title:** Canonical Ubuntu 18.04 LTS Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 11 Benchmark Date: 27 Apr 2023 3.4.0.34222 1.10.0  
-**FileName:** U_CAN_Ubuntu_18-04_LTS_STIG_V2R11_Manual-xccdf.xml  
-**Created:** 6/14/2023  
+**Release:** Release: 13 Benchmark Date: 24 Jan 2024 3.4.1.22916 1.10.0  
+**FileName:** U_CAN_Ubuntu_18-04_LTS_STIG_V2R13_Manual-xccdf.xml  
+**Created:** 2/6/2024  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **130** of **212** rules are automated; **61%**
+**Total Stig Rule Coverage:** **126** of **208** rules are automated; **61%**
 
 * **High (CAT I):** **8** of **17** rules are automated
-* **Medium (CAT II):** **106** of **169** rules are automated
+* **Medium (CAT II):** **102** of **165** rules are automated
 * **Low (CAT III):** **16** of **26** rules are automated
 
 ## Automated Rules
@@ -86,16 +86,12 @@
 | V-219275 | Medium | nxFileLineRule | nxFileLine |  |
 | V-219276 | Medium | nxFileLineRule | nxFileLine |  |
 | V-219277 | Medium | nxFileLineRule | nxFileLine |  |
-| V-219279.a | Medium | nxFileLineRule | nxFileLine |  |
-| V-219279.b | Medium | nxFileLineRule | nxFileLine |  |
 | V-219281.a | Medium | nxFileLineRule | nxFileLine |  |
 | V-219281.b | Medium | nxFileLineRule | nxFileLine |  |
 | V-219281.c | Medium | nxFileLineRule | nxFileLine |  |
 | V-219281.d | Medium | nxFileLineRule | nxFileLine |  |
 | V-219287.a | Medium | nxFileLineRule | nxFileLine |  |
 | V-219287.b | Medium | nxFileLineRule | nxFileLine |  |
-| V-219291.a | Medium | nxFileLineRule | nxFileLine |  |
-| V-219291.b | Medium | nxFileLineRule | nxFileLine |  |
 | V-219296.a | Medium | nxFileLineRule | nxFileLine |  |
 | V-219296.b | Medium | nxFileLineRule | nxFileLine |  |
 | V-219297.a | Medium | nxFileLineRule | nxFileLine |  |

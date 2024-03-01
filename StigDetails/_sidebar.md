@@ -39,12 +39,12 @@
   * [Adobe-AcrobatPro-2.1][AdobeAcrobatPro21]
   * [Adobe-AcrobatReader-1.6][AdobeAcrobatReader16]
   * [Adobe-AcrobatReader-2.1][AdobeAcrobatReader21]
-  * [DotNetFramework-4-2.1][DotNetFramework421]
   * [DotNetFramework-4-2.2][DotNetFramework422]
+  * [DotNetFramework-4-2.3][DotNetFramework423]
   * [FireFox-All-5.2][FireFoxAll52]
   * [FireFox-All-6.5][FireFoxAll65]
-  * [Google-Chrome-2.7][GoogleChrome27]
   * [Google-Chrome-2.8][GoogleChrome28]
+  * [Google-Chrome-2.9][GoogleChrome29]
   * [IISServer-10.0-2.10][IISServer100210]
   * [IISServer-10.0-2.9][IISServer10029]
   * [IISServer-8.5-2.4][IISServer8524]
@@ -53,8 +53,8 @@
   * [IISSite-10.0-2.9][IISSite10029]
   * [IISSite-8.5-2.7][IISSite8527]
   * [IISSite-8.5-2.8][IISSite8528]
-  * [InternetExplorer-11-2.1][InternetExplorer1121]
   * [InternetExplorer-11-2.2][InternetExplorer1122]
+  * [InternetExplorer-11-2.5][InternetExplorer1125]
   * [McAfee-8.8-VirusScan-5.16][McAfee88VirusScan516]
   * [MS-Edge-1.6][MSEdge16]
   * [MS-Edge-1.7][MSEdge17]
@@ -81,16 +81,16 @@
   * [Office-Word2016-1.1][OfficeWord201611]
   * [OracleJRE-8-1.5][OracleJRE815]
   * [OracleJRE-8-2.1][OracleJRE821]
-  * [RHEL-7-3.12][RHEL7312]
   * [RHEL-7-3.13][RHEL7313]
+  * [RHEL-7-3.14][RHEL7314]
   * [SqlServer-2012-Database-1.19][SqlServer2012Database119]
   * [SqlServer-2012-Database-1.20][SqlServer2012Database120]
   * [SqlServer-2012-Instance-1.19][SqlServer2012Instance119]
   * [SqlServer-2012-Instance-1.20][SqlServer2012Instance120]
   * [SqlServer-2016-Instance-2.10][SqlServer2016Instance210]
-  * [SqlServer-2016-Instance-2.9][SqlServer2016Instance29]
-  * [Ubuntu-18.04-2.11][Ubuntu1804211]
+  * [SqlServer-2016-Instance-2.11][SqlServer2016Instance211]
   * [Ubuntu-18.04-2.12][Ubuntu1804212]
+  * [Ubuntu-18.04-2.13][Ubuntu1804213]
   * [Vsphere-6.5-2.2][Vsphere6522]
   * [Vsphere-6.5-2.3][Vsphere6523]
   * [WindowsClient-10-2.7][WindowsClient1027]
@@ -158,12 +158,12 @@
 [AdobeAcrobatPro21]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatPro-2.1
 [AdobeAcrobatReader16]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatReader-1.6
 [AdobeAcrobatReader21]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatReader-2.1
-[DotNetFramework421]: https://github.com/Microsoft/PowerStig/wiki/DotNetFramework-4-2.1
 [DotNetFramework422]: https://github.com/Microsoft/PowerStig/wiki/DotNetFramework-4-2.2
+[DotNetFramework423]: https://github.com/Microsoft/PowerStig/wiki/DotNetFramework-4-2.3
 [FireFoxAll52]: https://github.com/Microsoft/PowerStig/wiki/FireFox-All-5.2
 [FireFoxAll65]: https://github.com/Microsoft/PowerStig/wiki/FireFox-All-6.5
-[GoogleChrome27]: https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.7
 [GoogleChrome28]: https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.8
+[GoogleChrome29]: https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.9
 [IISServer100210]: https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-2.10
 [IISServer10029]: https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-2.9
 [IISServer8524]: https://github.com/Microsoft/PowerStig/wiki/IISServer-8.5-2.4
@@ -172,8 +172,8 @@
 [IISSite10029]: https://github.com/Microsoft/PowerStig/wiki/IISSite-10.0-2.9
 [IISSite8527]: https://github.com/Microsoft/PowerStig/wiki/IISSite-8.5-2.7
 [IISSite8528]: https://github.com/Microsoft/PowerStig/wiki/IISSite-8.5-2.8
-[InternetExplorer1121]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.1
 [InternetExplorer1122]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.2
+[InternetExplorer1125]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.5
 [McAfee88VirusScan516]: https://github.com/Microsoft/PowerStig/wiki/McAfee-8.8-VirusScan-5.16
 [MSEdge16]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.6
 [MSEdge17]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.7
@@ -200,16 +200,16 @@
 [OfficeWord201611]: https://github.com/Microsoft/PowerStig/wiki/Office-Word2016-1.1
 [OracleJRE815]: https://github.com/Microsoft/PowerStig/wiki/OracleJRE-8-1.5
 [OracleJRE821]: https://github.com/Microsoft/PowerStig/wiki/OracleJRE-8-2.1
-[RHEL7312]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.12
 [RHEL7313]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.13
+[RHEL7314]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.14
 [SqlServer2012Database119]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Database-1.19
 [SqlServer2012Database120]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Database-1.20
 [SqlServer2012Instance119]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Instance-1.19
 [SqlServer2012Instance120]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Instance-1.20
 [SqlServer2016Instance210]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.10
-[SqlServer2016Instance29]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.9
-[Ubuntu1804211]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.11
+[SqlServer2016Instance211]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.11
 [Ubuntu1804212]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.12
+[Ubuntu1804213]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.13
 [Vsphere6522]: https://github.com/Microsoft/PowerStig/wiki/Vsphere-6.5-2.2
 [Vsphere6523]: https://github.com/Microsoft/PowerStig/wiki/Vsphere-6.5-2.3
 [WindowsClient1027]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-10-2.7

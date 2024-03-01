@@ -1,10 +1,10 @@
-# [RHEL 7 STIG, Version 3.12](https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.12)
+# [RHEL 7 STIG, Version 3.14](https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.14)
 
 **Title:** Red Hat Enterprise Linux 7 Security Technical Implementation Guide  
 **Version:** 3  
-**Release:** Release: 12 Benchmark Date: 26 Jul 2023 3.4.0.34222 1.10.0  
-**FileName:** U_RHEL_7_STIG_V3R12_Manual-xccdf.xml  
-**Created:** 8/28/2023  
+**Release:** Release: 14 Benchmark Date: 24 Jan 2024 3.4.1.22916 1.10.0  
+**FileName:** U_RHEL_7_STIG_V3R14_Manual-xccdf.xml  
+**Created:** 2/5/2024  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
 **Total Stig Rule Coverage:** **166** of **275** rules are automated; **60%**
 
