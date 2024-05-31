@@ -1,15 +1,15 @@
-# [Microsoft Windows 11 STIG, Version 1.4](https://github.com/Microsoft/PowerStig/wiki/WindowsClient-11-1.4)
+# [Microsoft Windows 11 STIG, Version 1.6](https://github.com/Microsoft/PowerStig/wiki/WindowsClient-11-1.6)
 
 **Title:** Microsoft Windows 11 Security Technical Implementation Guide  
 **Version:** 1  
-**Release:** Release: 4 Benchmark Date: 07 Jun 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_Windows_11_STIG_V1R4_Manual-xccdf.xml  
-**Created:** 6/5/2023  
+**Release:** Release: 6 Benchmark Date: 15 May 2024 3.4.1.22916 1.10.0  
+**FileName:** U_MS_Windows_11_STIG_V1R6_Manual-xccdf.xml  
+**Created:** 5/4/2024  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **237** of **272** rules are automated; **87%**
+**Total Stig Rule Coverage:** **238** of **275** rules are automated; **87%**
 
-* **High (CAT I):** **21** of **26** rules are automated
-* **Medium (CAT II):** **201** of **228** rules are automated
+* **High (CAT I):** **23** of **29** rules are automated
+* **Medium (CAT II):** **200** of **228** rules are automated
 * **Low (CAT III):** **15** of **18** rules are automated
 
 ## Automated Rules
@@ -74,8 +74,8 @@
 | V-253431.a | Medium | PermissionRule | RegistryAccessEntry |  |
 | V-253431.b | Medium | PermissionRule | RegistryAccessEntry |  |
 | V-253431.c | Medium | PermissionRule | RegistryAccessEntry |  |
-| V-253260.a | Medium | RegistryRule | RegistryPolicyFile |  |
-| V-253260.b | Medium | RegistryRule | RegistryPolicyFile |  |
+| V-253260.a | High | RegistryRule | RegistryPolicyFile |  |
+| V-253260.b | High | RegistryRule | RegistryPolicyFile |  |
 | V-253261 | Medium | RegistryRule | Registry |  |
 | V-253284 | High | RegistryRule | RegistryPolicyFile |  |
 | V-253287 | Medium | RegistryRule | RegistryPolicyFile |  |
@@ -211,6 +211,7 @@
 | V-253427.a | Medium | RootCertificateRule | CertificateDSC |  |
 | V-253427.b | Medium | RootCertificateRule | CertificateDSC |  |
 | V-253427.c | Medium | RootCertificateRule | CertificateDSC |  |
+| V-253427.d | Medium | RootCertificateRule | CertificateDSC |  |
 | V-253429.a | Medium | RootCertificateRule | CertificateDSC |  |
 | V-253429.b | Medium | RootCertificateRule | CertificateDSC |  |
 | V-253430.a | Medium | RootCertificateRule | CertificateDSC |  |
@@ -269,7 +270,7 @@
 | V-253255 | Medium | ManualRule |
 | V-253256 | Medium | ManualRule |
 | V-253257 | Medium | ManualRule |
-| V-253259 | Medium | ManualRule |
+| V-253259 | High | ManualRule |
 | V-253262 | Medium | ManualRule |
 | V-253264 | High | ManualRule |
 | V-253266 | Medium | ManualRule |
@@ -293,3 +294,5 @@
 | V-253470 | Medium | ManualRule |
 | V-253476 | Medium | ManualRule |
 | V-256893 | Medium | ManualRule |
+| V-257592 | Medium | ManualRule |
+| V-257770 | Medium | ManualRule |

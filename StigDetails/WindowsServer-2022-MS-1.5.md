@@ -1,26 +1,21 @@
-# [MS Windows Server 2022 DC STIG, Version 1.3](https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-DC-1.3)
+# [MS Windows Server 2022 MS STIG, Version 1.5](https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-1.5)
 
 **Title:** Microsoft Windows Server 2022 Security Technical Implementation Guide  
 **Version:** 1  
-**Release:** Release: 3 Benchmark Date: 07 Jun 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_Windows_Server_2022_DC_STIG_V1R3_Manual-xccdf.xml  
-**Created:** 5/19/2023  
+**Release:** Release: 5 Benchmark Date: 15 May 2024 3.4.1.22916 1.10.0  
+**FileName:** U_MS_Windows_Server_2022_MS_STIG_V1R5_Manual-xccdf.xml  
+**Created:** 5/4/2024  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **215** of **266** rules are automated; **81%**
+**Total Stig Rule Coverage:** **207** of **239** rules are automated; **87%**
 
-* **High (CAT I):** **20** of **28** rules are automated
-* **Medium (CAT II):** **186** of **226** rules are automated
-* **Low (CAT III):** **9** of **12** rules are automated
+* **High (CAT I):** **19** of **22** rules are automated
+* **Medium (CAT II):** **179** of **206** rules are automated
+* **Low (CAT III):** **9** of **11** rules are automated
 
 ## Automated Rules
 
 | StigRuleId | Severity | RuleType | DscResource | DuplicateOf |
 | :---- | :---- | :---- | :---- | :---- |
-| V-254386 | Medium | AccountPolicyRule | AccountPolicy |  |
-| V-254387 | Medium | AccountPolicyRule | AccountPolicy |  |
-| V-254388 | Medium | AccountPolicyRule | AccountPolicy |  |
-| V-254389 | Medium | AccountPolicyRule | AccountPolicy |  |
-| V-254390 | Medium | AccountPolicyRule | AccountPolicy |  |
 | V-254285 | Medium | AccountPolicyRule | AccountPolicy |  |
 | V-254286 | Medium | AccountPolicyRule | AccountPolicy |  |
 | V-254287 | Medium | AccountPolicyRule | AccountPolicy |  |
@@ -62,10 +57,6 @@
 | V-254330 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254331 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254332 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
-| V-254407 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
-| V-254408 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
-| V-254409 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
-| V-254410 | Medium | AuditPolicyRule | AuditPolicySubcategory |  |
 | V-254247 | Medium | AuditSettingRule | AuditSetting |  |
 | V-254250 | High | AuditSettingRule | AuditSetting |  |
 | V-254251 | Medium | PermissionRule | NTFSAccessEntry |  |
@@ -79,8 +70,6 @@
 | V-254297 | Medium | PermissionRule | NTFSAccessEntry |  |
 | V-254298 | Medium | PermissionRule | NTFSAccessEntry |  |
 | V-254299 | Medium | PermissionRule | NTFSAccessEntry |  |
-| V-254391 | High | PermissionRule | NTFSAccessEntry |  |
-| V-254392 | High | PermissionRule | NTFSAccessEntry |  |
 | V-254276 | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-254277 | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-254333 | Medium | RegistryRule | RegistryPolicyFile |  |
@@ -137,8 +126,12 @@
 | V-254382 | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-254383 | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-254384 | Medium | RegistryRule | RegistryPolicyFile |  |
-| V-254416 | Medium | RegistryRule | Registry |  |
-| V-254417 | Medium | RegistryRule | Registry |  |
+| V-254429 | Medium | RegistryRule | RegistryPolicyFile |  |
+| V-254430 | Medium | RegistryRule | RegistryPolicyFile |  |
+| V-254431 | Medium | RegistryRule | RegistryPolicyFile |  |
+| V-254432 | Medium | RegistryRule | Registry |  |
+| V-254433 | Medium | RegistryRule | Registry |  |
+| V-254441 | High | RegistryRule | RegistryPolicyFile |  |
 | V-254446 | High | RegistryRule | Registry |  |
 | V-254449 | Medium | RegistryRule | Registry |  |
 | V-254450 | Medium | RegistryRule | Registry |  |
@@ -184,6 +177,7 @@
 | V-254442.a | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254442.b | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254442.c | Medium | RootCertificateRule | CertificateDSC |  |
+| V-254442.d | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254443 | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254444 | Medium | RootCertificateRule | CertificateDSC |  |
 | V-254465 | High | SecurityOptionRule | SecurityOption |  |
@@ -192,15 +186,13 @@
 | V-254448 | Medium | SecurityOptionRule | SecurityOption |  |
 | V-254248 | Medium | ServiceRule | Service |  |
 | V-254265 | Medium | ServiceRule | Service |  |
-| V-254418 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254419 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254420 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254421 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254422 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254423 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254424 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254425 | Medium | UserRightRule | UserRightsAssignment |  |
-| V-254426 | Medium | UserRightRule | UserRightsAssignment |  |
+| V-254434 | Medium | UserRightRule | UserRightsAssignment |  |
+| V-254435 | Medium | UserRightRule | UserRightsAssignment |  |
+| V-254436 | Medium | UserRightRule | UserRightsAssignment |  |
+| V-254437 | Medium | UserRightRule | UserRightsAssignment |  |
+| V-254438 | Medium | UserRightRule | UserRightsAssignment |  |
+| V-254439 | Medium | UserRightRule | UserRightsAssignment |  |
+| V-254440 | Medium | UserRightRule | UserRightsAssignment |  |
 | V-254491 | Medium | UserRightRule | UserRightsAssignment |  |
 | V-254492 | High | UserRightRule | UserRightsAssignment |  |
 | V-254493 | Medium | UserRightRule | UserRightsAssignment |  |
@@ -242,10 +234,6 @@
 | V-254261 | Medium | DocumentRule |
 | V-254264 | Medium | DocumentRule |
 | V-254266 | Medium | DocumentRule |
-| V-254393 | High | DocumentRule |
-| V-254395 | High | DocumentRule |
-| V-254398 | Medium | DocumentRule |
-| V-254414 | High | DocumentRule |
 | V-254238 | Medium | ManualRule |
 | V-254239 | Medium | ManualRule |
 | V-254240 | High | ManualRule |
@@ -259,7 +247,7 @@
 | V-254258 | Medium | ManualRule |
 | V-254259 | Medium | ManualRule |
 | V-254260 | Medium | ManualRule |
-| V-254262 | Medium | ManualRule |
+| V-254262 | High | ManualRule |
 | V-254263 | Medium | ManualRule |
 | V-254267 | Medium | ManualRule |
 | V-254268 | Medium | ManualRule |
@@ -270,20 +258,5 @@
 | V-254284 | Medium | ManualRule |
 | V-254294 | Medium | ManualRule |
 | V-254295 | Medium | ManualRule |
-| V-254385 | High | ManualRule |
-| V-254394 | High | ManualRule |
-| V-254396 | Medium | ManualRule |
-| V-254397 | Medium | ManualRule |
-| V-254399 | High | ManualRule |
-| V-254400 | Low | ManualRule |
-| V-254401 | Medium | ManualRule |
-| V-254402 | Medium | ManualRule |
-| V-254403 | Medium | ManualRule |
-| V-254404 | Medium | ManualRule |
-| V-254405 | Medium | ManualRule |
-| V-254406 | Medium | ManualRule |
-| V-254412 | Medium | ManualRule |
-| V-254413 | High | ManualRule |
-| V-254415 | Medium | ManualRule |
-| V-254427 | Medium | ManualRule |
+| V-254428 | High | ManualRule |
 | V-254282 | Medium | ManualRule |

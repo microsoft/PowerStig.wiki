@@ -1,15 +1,15 @@
-# [MS Windows 10 STIG, Version 2.7](https://github.com/Microsoft/PowerStig/wiki/WindowsClient-10-2.7)
+# [MS Windows 10 STIG, Version 2.9](https://github.com/Microsoft/PowerStig/wiki/WindowsClient-10-2.9)
 
 **Title:** Microsoft Windows 10 Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 7 Benchmark Date: 07 Jun 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_Windows_10_STIG_V2R7_Manual-xccdf.xml  
-**Created:** 6/5/2023  
+**Release:** Release: 9 Benchmark Date: 15 May 2024 3.4.1.22916 1.10.0  
+**FileName:** U_MS_Windows_10_STIG_V2R9_Manual-xccdf.xml  
+**Created:** 5/4/2024  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **246** of **276** rules are automated; **89%**
+**Total Stig Rule Coverage:** **246** of **278** rules are automated; **88%**
 
-* **High (CAT I):** **23** of **27** rules are automated
-* **Medium (CAT II):** **205** of **228** rules are automated
+* **High (CAT I):** **26** of **31** rules are automated
+* **Medium (CAT II):** **202** of **226** rules are automated
 * **Low (CAT III):** **18** of **21** rules are automated
 
 ## Automated Rules
@@ -73,9 +73,9 @@
 | V-220907.a | Medium | PermissionRule | RegistryAccessEntry |  |
 | V-220907.b | Medium | PermissionRule | RegistryAccessEntry |  |
 | V-220907.c | Medium | PermissionRule | RegistryAccessEntry |  |
-| V-220703.a | Medium | RegistryRule | RegistryPolicyFile |  |
-| V-220703.b | Medium | RegistryRule | RegistryPolicyFile |  |
-| V-220704 | Medium | RegistryRule | Registry |  |
+| V-220703.a | High | RegistryRule | RegistryPolicyFile |  |
+| V-220703.b | High | RegistryRule | RegistryPolicyFile |  |
+| V-220704 | High | RegistryRule | Registry |  |
 | V-220727 | High | RegistryRule | RegistryPolicyFile |  |
 | V-220730 | Medium | RegistryRule | RegistryPolicyFile |  |
 | V-220731 | Medium | RegistryRule | RegistryPolicyFile |  |
@@ -278,7 +278,7 @@
 | V-220698 | Medium | ManualRule |
 | V-220699 | Medium | ManualRule |
 | V-220700 | Low | ManualRule |
-| V-220702 | Medium | ManualRule |
+| V-220702 | High | ManualRule |
 | V-220705 | Medium | ManualRule |
 | V-220707 | High | ManualRule |
 | V-220709 | Medium | ManualRule |
@@ -297,3 +297,5 @@
 | V-220904 | Medium | ManualRule |
 | V-220952 | Medium | ManualRule |
 | V-256894 | Medium | ManualRule |
+| V-257589 | Medium | ManualRule |
+| V-257593 | Medium | ManualRule |

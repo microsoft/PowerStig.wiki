@@ -1,15 +1,15 @@
-# [MS SQL Server 2016 Instance STIG, Version 2.10](https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.10)
+# [MS SQL Server 2016 Instance STIG, Version 2.12](https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.12)
 
 **Title:** MS SQL Server 2016 Instance Security Technical Implementation Guide  
 **Version:** 2  
-**Release:** Release: 10 Benchmark Date: 27 Jul 2023 3.4.0.34222 1.10.0  
-**FileName:** U_MS_SQL_Server_2016_Instance_STIG_V2R10_Manual-xccdf.xml  
-**Created:** 8/15/2023  
+**Release:** Release: 12 Benchmark Date: 24 Apr 2024 3.4.1.22916 1.10.0  
+**FileName:** U_MS_SQL_Server_2016_Instance_STIG_V2R12_Manual-xccdf.xml  
+**Created:** 5/20/2024  
 **Description:** This Security Technical Implementation Guide is published as a tool to improve the security of Department of Defense (DOD) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.  
-**Total Stig Rule Coverage:** **67** of **124** rules are automated; **54%**
+**Total Stig Rule Coverage:** **67** of **125** rules are automated; **54%**
 
 * **High (CAT I):** **26** of **34** rules are automated
-* **Medium (CAT II):** **41** of **88** rules are automated
+* **Medium (CAT II):** **41** of **89** rules are automated
 * **Low (CAT III):** **0** of **2** rules are automated
 
 ## Automated Rules
@@ -131,7 +131,8 @@
 | V-214042 | Low | DocumentRule |
 | V-214044 | Low | DocumentRule |
 | V-214045 | High | DocumentRule |
-| V-213934 | High | ManualRule |
+| V-259739 | High | DocumentRule |
+| V-213934 | Medium | ManualRule |
 | V-213935 | Medium | ManualRule |
 | V-213944 | Medium | ManualRule |
 | V-213953 | Medium | ManualRule |
