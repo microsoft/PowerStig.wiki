@@ -1,7 +1,14 @@
+
 # What is PowerStig?
-**PowerSTIG** is a PowerShell module that provides a collection of PowerShell DSC composite resources used to apply DISA STIG security baselines.
+
+**PowerSTIG** is a PowerShell module updated quarterly and hosted on PowerShellGallery.com, that provides a collection of PowerShell DSC composite resources used to apply DISA STIG security baselines.
+
 Each supported “product” is implemented as its own DSC composite resource. For example, since PowerSTIG supports the Windows 11 Client STIG, the PowerStig module includes a corresponding Windows 11 Client composite resource.
-When you reference one of these composite resources in your DSC configuration, PowerSTIG applies the applicable STIG rules for that product, securing the endpoint according to DISA guidance.
+For more information, see what is a composite resource.
+
+When you reference one of these composite resources in your DSC configuration, PowerSTIG applies the applicable STIG rules for that product, securing the endpoint according to DISA guidance. 
+For more information, see [what is a composite resource](WhatIsACompositeResource.md).
+
 
 Installing PowerSTIG provides everything you need to author PowerShell DSC configuration files that define how an endpoint should be secured.
 For example, if you are managing a Windows 11 client, you may want that system to comply with the Windows 11 DISA STIG. If the same system also runs a .NET application, you can additionally apply the .NET STIG by including both composite resources in your DSC configuration. PowerSTIG allows you to layer multiple STIGs together, ensuring the endpoint is secured according to all applicable security baselines.
