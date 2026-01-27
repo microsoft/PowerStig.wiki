@@ -8,7 +8,7 @@ None
 
 ## Parameters
 
-| Parameter | Attribute | DataType | Description | Allowed Values |
+| Parameter | Required | DataType | Description | Allowed Values |
 | --------- | --------- | -------- | ----------- | -------------- |
 | IisVersion | True | String | The version of the IIS STIG to apply and monitor | 8.5,10.0 |
 | WebSiteName | True | String | Name of the website(s) to target |  |
