@@ -1,4 +1,3 @@
-
 ## [Adobe](AdobeFull.md)
 ## [Chrome](ChromeFull.md)
 ## [DotNetFramework](DotNetFrameworkFull.md)
