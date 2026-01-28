@@ -1,9 +1,7 @@
 # PowerStig
 
 * [Home][home]
-* [Important DISA STIG Updates][disastigchanges]
 * [Getting Started][gettingstarted]
-  * [No existing DSC infrastructure][WhatIsACompositeResource]
 * [Composite Resources][WhatIsACompositeResource]
   * [Adobe][adobe]
   * [Chrome][chrome]
