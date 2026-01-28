@@ -2,7 +2,9 @@
 
 * [Home][home]
 * [Getting Started][gettingstarted]
-* [Composite Resources][WhatIsACompositeResource]
+* [What is a PowerShell Module][WhatIsaPowerShellModule]
+* [What is a PowerShell DSC Composite Resource][compositeresources]
+* [Composite Resources][compositeresources]
   * [Adobe][adobe]
   * [Chrome][chrome]
   * [DotnetFramework][dotnetFramework]
@@ -23,7 +25,6 @@
   * [WindowsDnsServer][windowsdnsserver]
   * [WindowsFirewall][windowsfirewall]
   * [WindowsServer][windowsserver]
-
 * [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
 * [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
 * [PowerSTIG & DSC for Linux][PowerSTIG-&-Desired-State-Configuration-for-Linux]
@@ -36,8 +37,8 @@
 * [STIG Coverage Summary][stigcoveragesummary]
 
 [home]:                                              https://github.com/Microsoft/PowerStig/wiki/home
-[disastigchanges]:                                   https://github.com/Microsoft/PowerStig/wiki/DisaStigChanges
-[compositeresources]:                                https://github.com/Microsoft/PowerStig/wiki/CompositeResources
+[WhatIsaPowerShellModule]:                           https://github.com/Microsoft/PowerStig/wiki/WhatIsAPowerShellModule
+[compositeresources]:                                https://github.com/Microsoft/PowerStig/wiki/whatIsACompositeResource
 [gettingstarted]:                                    https://github.com/Microsoft/PowerStig/wiki/GettingStarted
 [adobe]:                                             https://github.com/Microsoft/PowerStig/wiki/Adobe
 [chrome]:                                            https://github.com/Microsoft/PowerStig/wiki/Chrome
