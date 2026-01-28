@@ -3,8 +3,8 @@
 
 **PowerSTIG** is a PowerShell module updated quarterly and hosted on PowerShellGallery.com, that provides a collection of PowerShell DSC (v2) composite resources used to apply DISA STIG security baselines.
 <br>For more information, see:<br>
-[what is a PowerShell Module](WhatIsAPowerShellModule).<br>
-[what is a composite resource](WhatIsACompositeResource).<br>
+[What is a PowerShell Module](WhatIsAPowerShellModule).<br>
+[What is a Composite Resource](WhatIsACompositeResource).<br>
 
 Each supported “product” is implemented as its own DSC composite resource. For example, since PowerSTIG supports the Windows 11 Client STIG, the PowerSTIG module includes a corresponding Windows 11 Client composite resource.
 
