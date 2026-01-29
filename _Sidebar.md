@@ -24,7 +24,7 @@
   * [WindowsDnsServer][windowsdnsserver]
   * [WindowsFirewall][windowsfirewall]
   * [WindowsServer][windowsserver]
-*[Organizational Settings](WhatAreOrganizationalSettings)
+* [What are Organizational Settings][orgSettings]
 * [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
 * [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
 * [PowerSTIG & DSC for Linux][PowerSTIG-&-Desired-State-Configuration-for-Linux]
@@ -38,7 +38,7 @@
 
 
 
-
+[orgSettings]:                                       https://github.com/Microsoft/PowerStig/wiki/WhatAreOrganizationalSettings
 [home]:                                              https://github.com/Microsoft/PowerStig/wiki/home
 [WhatIsaPowerShellModule]:                           https://github.com/Microsoft/PowerStig/wiki/WhatIsAPowerShellModule
 [compositeresources]:                                https://github.com/Microsoft/PowerStig/wiki/whatIsACompositeResource
