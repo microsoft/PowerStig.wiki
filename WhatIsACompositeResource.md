@@ -11,7 +11,29 @@ A **PowerShell DSC (Desired State Configuration) resource** is a packaged set of
 
 Each DSC resource is designed to work with a **related group of objects or settings**, providing a standardized way to declare how those settings should be configured and enforced.
 
-For example, the **Registry** DSC resource (which ships with Windows PowerShell) allows DSC configurations to manage Windows Registry keys and values declaratively. Rather than writing custom scripts, you describe the desired registry state in a configuration file, and DSC ensures that state is applied and maintained.
+For example, the **Registry** DSC resource (which ships with Windows PowerShell) allows DSC configurations to manage Windows Registry keys and values declaratively. Rather than writing custom scripts, you describe the desired registry state in a configuration file, and DSC ensures that state is applied and maintained.  Each resource may have different parameters, for example when working with the Windows registry, you have Keys and Values, but when working with the DSC File resource, you have path's and filenames.  
+
+Here is an example of using the Registry DSC resource.
+
+```powershell
+
+Configuration SetContosoRegistry
+{
+    Import-DscResource -ModuleName PSDesiredStateConfiguration
+
+    Node 'localhost'
+    {
+        Registry EnableContosoFeature
+        {
+            Ensure    = 'Present'
+            Key       = 'HKLM:\Software\Contoso'
+            ValueName = 'EnableFeature'
+            ValueType = 'Dword'
+            ValueData = 1
+        }
+    }
+
+```
 
 In short, DSC resources:
 - Represent a single area of configuration (registry, files, services, firewall rules, etc.)
