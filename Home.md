@@ -13,7 +13,7 @@ When you create DSC configuration files for your devices, you reference these co
 
 For a full list of supported products see [Supported STIGs](SupportedStigs)
 
-## Windows 11 with DotNet configuration example
+## Windows 11 with DotNet Configuration Example
 ```powershell
 Configuration PowerStig
 {

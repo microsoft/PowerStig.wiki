@@ -1,7 +1,6 @@
 # PowerStig
 
 * [Home][home]
-* [Getting Started][gettingstarted]
 * [What is a PowerShell Module][WhatIsaPowerShellModule]
 * [What is a PowerShell DSC Composite Resource][compositeresources]
 * [Composite Resources][compositeresources]
