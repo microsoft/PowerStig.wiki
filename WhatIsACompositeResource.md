@@ -32,6 +32,7 @@ Configuration SetContosoRegistry
             ValueData = 1
         }
     }
+}
 
 ```
 
@@ -57,7 +58,7 @@ All of these steps can then be exposed as **a single logical resource** with a s
 
 Composite resources are not implemented as PowerShell classes or MOF schemas. Instead, they are written as **PowerShell DSC configurations** and packaged inside a module so they behave like first‑class DSC resources.
 
-## End-To-End Windows PowerShell DSC Composite Resource Example
+## End-to-End Windows PowerShell DSC Composite Resource Example
 
 ### Reasoning
 Contoso has a baseline that ALL workstations contains.  The baseline has the following:
@@ -102,7 +103,7 @@ C:\Program Files\WindowsPowerShell\Modules\MyCompany.Baseline\1.0.0.0\MyCompany.
 
 ## Manifest Contents
 
-``` PowerShell
+``` powerShell
 
 @{
     # This module only contains composite resources; RootModule is empty.
@@ -131,7 +132,7 @@ C:\Program Files\WindowsPowerShell\Modules\MyCompany.Baseline\1.0.0.0\DscResourc
 ## Schema Contents
 This is the interface the consumer of this composite resource will use.  The consumer can pass in different values or use the defaults
 Once this composite resource is created, we can begin using it.
-``` PowerShell
+``` powerShell
 
 # This is a Composite Resource implemented as a Configuration.
 # Do NOT put Import-DscResource here. The consuming configuration will handle imports.
@@ -188,7 +189,7 @@ If you use community resources (e.g., xPSDesiredStateConfiguration), the consumi
 
 Save as ApplyBaseline.ps1 anywhere (e.g., your working folder):
 
-``` PowerShell
+``` powerShell
 
 Configuration ApplyBaseline
 {
@@ -235,7 +236,7 @@ This cmdlet instructs the Local Configuration Manager (think PowerShell DSC agen
 
 ## Verify
 
-``` PowerShell
+``` powerShell
 
 # Registry value
 Get-ItemProperty -Path 'HKLM:\Software\Contoso' -Name 'EnableFeature'
@@ -247,28 +248,6 @@ Get-ChildItem -Path 'C:\Contoso' -Force
 Test-DscConfiguration -Detailed
 
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## Why Use Composite Resources?
 
@@ -288,3 +267,4 @@ They are especially useful in larger solutions—such as security baselines, app
 - A **DSC composite resource** combines multiple DSC resources into a single reusable unit
 - Composite resources are written using PowerShell DSC configurations
 - They enable cleaner, more maintainable, and standardized DSC implementations
+- PowerStig creates composite resources that you consume in your configuration files.
