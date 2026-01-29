@@ -2,6 +2,7 @@
 
 * [Home][home]
 * [What is a PowerShell Module][WhatIsaPowerShellModule]
+* [What is a PowerShell DSC Resource][compositeresources]
 * [What is a PowerShell DSC Composite Resource][compositeresources]
 * [Composite Resources][compositeresources]
   * [Adobe][adobe]
