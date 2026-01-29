@@ -24,31 +24,64 @@ Adobe [String] #ResourceName
 We can see above the AdobeApp parameter is REQUIRED (not surrounded by []) while all other parameters are optional.  Here is the minimal configuration given the above syntax
 
 ``` powershell
-
-Adobe AdobeBaseline
+Configuration myConfig
 {
-    AdobeApp = 'AcrobatReader'
+    Import-DscResource -Name Adobe
+    Adobe AdobeBaseline
+    {
+        AdobeApp = 'AcrobatReader'
+    }
 }
 
+myConfig # calls the configuration above that creates the output structure
+```
+
+```text
+the node {} block of a PowerShell DSC v2 Configuration is optional.  When ommited, DSC implicitly injects a node named localhost.
+```
+
+```text
+Compiled output structure
+myConfig/   (directory name derived from the configuration name)
+└─ localhost.mof   (implicitly generated localhost when the Node block is omitted)
 ```
 
 Adding the PowerStig version assists in determining if/when upgrades are needed
 ```powershell
-
-Adobe AdobeBaseline
+Configuration myConfig
 {
-    AdobeApp    = 'AcrobatReader'
-    StigVersion = [Version]'3.2.0'
+    Import-DscResource -Name Adobe
+    Adobe AdobeBaseline
+    {
+        AdobeApp    = 'AcrobatReader'
+        StigVersion = [Version]'2.1'
+    }
 }
 
 ```
 
-A more complete example
+A more complete example, including optional organizational settings.  For more information on organization settings see [Organizational Settings](WhatAreOrganizationalSettings)
+
+in this example you populare the $MyOrgAdobeSettings hashtable prior to using the variable in the configuration.  A typical example would be
 ```powershell
 
+$MyOrgAdobeSettings = @{
+    
+}
+Configuration myConfig
+{
+    Import-DscResource -Name Adobe
+    Adobe AdobeBaseline
+    {
+        AdobeApp    = 'AcrobatReader'
+        StigVersion = [Version]'2.1'
+        OrgSettings = $MyOrgAdobeSettings
+        SkipRule    = @('ADOBE-00-000001')
+    }
+}
     Adobe AdobeBaseline {
         AdobeApp    = 'AcrobatReader'
-        StigVersion = [Version]'3.2.0'
+        StigVersion = [Version]'1.6'
         OrgSettings = $MyOrgAdobeSettings
         SkipRule    = @('ADOBE-00-000001')
     }
@@ -78,37 +111,4 @@ TechnologyVersion : AcrobatReader
 TechnologyRole    : 
 Version           : 2.1
 RuleList          : {}
-```
-
-## Examples
-
-### Example 1
-
-In this example, the FireFox STIG is processed by the composite resource
-
-```powershell
-
-Configuration Example
-{
-    param
-    (
-        [parameter()]
-        [string]
-        $NodeName = 'localhost'
-    )
-
-    Import-DscResource -ModuleName PowerStig
-
-    Node $NodeName
-    {
-        FireFox FireFoxSettings
-        {
-            StigVersion = '4.29'
-            InstallDirectory = 'C:\Program Files\Mozilla Firefox'
-        }
-    }
-}
-
-Example
-
 ```

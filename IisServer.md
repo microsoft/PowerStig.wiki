@@ -22,7 +22,7 @@ None
 
 ### Apply the IIS Server STIG V1R1 to a node
 
-```PowerShell
+```powerShell
 <#
     Use the embedded STIG data with default range values to apply the most recent STIG settings.
     In this example, the composite resource gets the highest IIS 10.0 Server STIG version
