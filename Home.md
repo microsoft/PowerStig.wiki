@@ -9,7 +9,7 @@
 
 Each supported “product” is implemented as its own DSC composite resource. For example, since PowerSTIG supports the Windows 11 Client STIG, the PowerSTIG module includes a corresponding Windows 11 Client composite resource.
 
-When you create DSC configuration files for your devices, you reference these composite resources to apply the associated security settings.  The composite resources reference compiled data located in PowerStig's processed directory.  This means that by just referencing the Windows 11 Client Partial Configuration, you can set hundreds of security settings with little code.
+When you create DSC configuration files for your devices, you reference these composite resources to apply the associated security settings.  The composite resources reference compiled data located in PowerStig's processed directory ().  This means that by just referencing the Windows 11 Client Partial Configuration, you can set hundreds of security settings with little code.
 
 For a full list of supported products see [Supported STIGs](SupportedStigs)
 
