@@ -24,6 +24,7 @@
   * [WindowsDnsServer][windowsdnsserver]
   * [WindowsFirewall][windowsfirewall]
   * [WindowsServer][windowsserver]
+*[Organizational Settings](WhatAreOrganizationalSettings)
 * [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
 * [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
 * [PowerSTIG & DSC for Linux][PowerSTIG-&-Desired-State-Configuration-for-Linux]
@@ -34,6 +35,9 @@
 * [STIG Caveats][stigcaveats]
   * [SqlServer][sqlservercaveats]
 * [STIG Coverage Summary][stigcoveragesummary]
+
+
+
 
 [home]:                                              https://github.com/Microsoft/PowerStig/wiki/home
 [WhatIsaPowerShellModule]:                           https://github.com/Microsoft/PowerStig/wiki/WhatIsAPowerShellModule
