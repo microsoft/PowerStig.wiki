@@ -18,11 +18,50 @@ For more information:
 ## PowerSTIG DSC Composite Resources
 
 Each supported **product** in PowerSTIG is implemented as its own **DSC composite resource**.  
-For example, because PowerSTIG supports the **Windows 11 Client STIG**, the PowerSTIG module includes a corresponding **`WindowsClient`** composite resource.
+For example, because PowerSTIG supports the **Windows 11 Client STIG** (created by DISA), the PowerSTIG module includes a corresponding **`WindowsClient`** composite resource.
 
-When you create DSC configuration files for your devices, you reference these composite resources to apply the associated security settings. Each composite resource internally references **compiled STIG data** stored in PowerSTIG’s *processed* data directory.  
+When you create DSC configuration files for your devices, you reference these composite resources to apply the associated security settings. Each composite resource internally references **compiled STIG data** stored in PowerSTIG’s *processed* data directory.  This is the data that is updated quarterly.
 
-As a result, simply referencing the **WindowsClient** composite resource in a configuration allows you to apply **hundreds of security settings** with only a small amount of PowerShell code.  Windows 11 with DotNet example below.
+As a result, this simple DSC configuration: 
+```powershell
+Configuration PowerStig
+{
+    Import-DscResource -ModuleName PowerStig -ModuleVersion 4.28.0
+
+        WindowsClient 11-Baseline
+        {
+            StigVersion = "2.5"
+            OsVersion = "11"
+        }
+}
+. PowerStig -OutputPath "c:\class\mof"
+```
+
+Produces a **MOF file** that can be applied to target devices to enforce **hundreds of security settings** defined by the **DISA STIG**.  
+The generated MOF file is **human‑readable**, allowing you to open it with a text editor (such as Notepad) to inspect exactly which settings will be applied **before enforcement**.
+
+
+### Version Alignment Requirements
+
+The PowerSTIG module version referenced by `-ModuleVersion` (for example, **PowerSTIG 4.28.0**) **must be installed** on the machine running the configuration. If that version is not present, either install it or update the configuration to reference the version currently installed on your system.
+
+
+```powershell
+Import-DscResource -ModuleName PowerSTIG -ModuleVersion 4.28.0
+```
+
+## Selecting the Correct `StigVersion`
+
+The `StigVersion` specified for the **`WindowsClient`** DSC resource must correspond to a **STIG version that exists within the installed PowerSTIG module**.
+
+For example, in **PowerSTIG version 4.28.0**, the latest supported **Windows 11 Client STIG** version is **2.5**. This can be verified by inspecting the *Processed* STIG data directory:
+
+```text
+C:\Program Files\WindowsPowerShell\Modules\PowerSTIG\4.28.0\StigData\Processed\
+```
+
+PowerStig version 4.28.0 also contains WindowsClient 11 v2.4, as you can see if you navigate to the Processed directory, but in most cases you want to use the latest (highest version), of a particular STIG
+
 
 ---
 
