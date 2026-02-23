@@ -10,9 +10,9 @@ For readers who are interested in how PowerSTIG works under the hood, the **impl
 
 
 For more information:
-- [What is a PowerShell Module](WhatIsAPowerShellModule).
-- [What is a PowerShell DSC Resource (v2)](WhatIsACompositeResource#what-is-a-powershell-dsc-resource).
-- [What is a Composite Resource](WhatIsACompositeResource).
+- [What is a PowerShell Module](https://learn.microsoft.com/en-us/powershell/scripting/developer/module/understanding-a-windows-powershell-module?view=powershell-7.5).
+- [What is a PowerShell DSC Resource (v2)](https://learn.microsoft.com/en-us/powershell/dsc/concepts/resources/overview?view=dsc-3.0).
+- [What is a Composite Resource](https://learn.microsoft.com/en-us/powershell/dsc/resources/authoringresourcecomposite?view=dsc-1.1).
 
 
 ## PowerSTIG DSC Composite Resources
