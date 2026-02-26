@@ -14,6 +14,39 @@ For more information:
 - [What is a PowerShell DSC Resource (v2)](https://learn.microsoft.com/en-us/powershell/dsc/concepts/resources/overview?view=dsc-3.0).
 - [What is a Composite Resource](https://learn.microsoft.com/en-us/powershell/dsc/resources/authoringresourcecomposite?view=dsc-1.1).
 
+## How to use PowerStig?
+
+
+1. **Install PowerStig** - PowerStig is a PowerShell module hosted on [PowershellGallery.com](https://www.powershellgallery.com).  You can install the PowerStig module with an internet connected Windows machine and following the steps below.
+   <ol type="a">
+     <li>Open PowerShell ISE or a PowerShell cmd prompt as an administrator (PowerShell v5)</li>
+     <li>In the script pane (top) in the ISE, or the cmd prompt, type "Install-Module -Name PowerStig" and run the script (F5).  This will install the PowerStig module in the default location.
+    <ol type="a">
+      <li><img src="images/InstallPowerStigISE.png" alt="Install PowerStig" /></li>
+    </ol>
+     </li>
+    <li>You may receive a warning about installing from an untrusted repository (PowerShellGallery.com).  Select Yes to continue.
+    <ol type="a">
+      <li><img src="images/UntrustedRepo.png" alt="Untrusted Repo" /></li>
+    </ol>
+     </li>
+     <li>Testing the install
+    <ol type="a">
+      <li>Using the PowerShell ISE or a PowerShell command prompt as administrator, type "Get-DscResource -Module PowerStig".  Run the command.  The output is a list DSC Resources included in that module, which equates to the actual products PowerStig supports.  T </li>
+      <li><img src="images/Get-DscResource.png" alt="Get-DscResource" /></li>
+    </ol>
+  </li>
+   
+   </ol>
+
+   
+2. Build the project
+   <ol type="a">
+     <li>Restore packages</li>
+     <li>Compile solution</li>
+     <li>Review build output</li>
+   </ol>
+
 
 ## PowerSTIG DSC Composite Resources
 
@@ -37,8 +70,10 @@ Configuration PowerStig
 . PowerStig -OutputPath "c:\class\mof"
 ```
 
-Produces a **MOF file** that can be applied to target devices to enforce **hundreds of security settings** defined by the **DISA STIG**.  
+Produces a **MOF file** (the line . PowerStig -OutputPath "c:\class\mof" runs the configuration and produces a .mof file in the OutputPath.  The .mof file is the file that can be applied to target devices to enforce **hundreds of security settings** defined by the **DISA STIG**.
+A typical configuration file can contain hundreds of settings, from Files must exist/not exist, to registry settings, to adding Windows features, and so on.  
 The generated MOF file is **human‑readable**, allowing you to open it with a text editor (such as Notepad) to inspect exactly which settings will be applied **before enforcement**.
+There is a .Net utility (Mof Inspector)for viewing the contents of the .mof files created by PowerStig.  The x64 executable is located [here on github.com]https://github.com/MrasmussenGit/MofInspector/releases/download/v-1.0.0.9/MofInspector.zip  
 
 
 ### Version Alignment Requirements
