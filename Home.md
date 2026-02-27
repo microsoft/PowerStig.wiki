@@ -263,5 +263,4 @@ Configuration PowerStig
 . PowerStig -OutputPath "c:\someFolder"
 ```
 When run, the configuration above outputs `localhost.mof` (from `Node localhost`). This MOF contains hundreds of security settings for a Windows 11 client with .NET.
-        {
 
