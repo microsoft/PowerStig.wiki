@@ -1,10 +1,7 @@
 # PowerStig
 
 * [Home][home]
-* [What is a PowerShell Module][WhatIsaPowerShellModule]
-* [What is a PowerShell DSC Resource][compositeresources]
-* [What is a PowerShell DSC Composite Resource][compositeresources]
-* [Composite Resources][compositeresources]
+* Composite Resources
   * [Adobe][adobe]
   * [Chrome][chrome]
   * [DotnetFramework][dotnetFramework]
@@ -28,7 +25,6 @@
 * [What are Organizational Settings][orgSettings]
 * [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
 * [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
-* [PowerSTIG & DSC for Linux][PowerSTIG-&-Desired-State-Configuration-for-Linux]
 * [Backup and Revert Settings][Backup-and-Revert]
 * [PowerSTIG Archive Log][powerstigarchivelog]
   * [HardCodedRule Examples][hardcodedexamples]
