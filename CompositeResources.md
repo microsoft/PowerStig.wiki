@@ -1,188 +1,180 @@
+# PowerSTIG Composite Resources
 
-Each composite resource requests the list of STIG rules through a standard interface.
-Any organizational settings, Exceptions, and Skipped rules are injected into the rule list before being returned to the composite for compilation.
-Once the list of rules is returned, each rule type is passed to the respective DSC Resource to process the data.
-The first time that you run a PowerSTIG configuration against a server, there will probably be many non-compliant settings.
-This will most likely be due to the default organizational settings not being aligned to your local values.
+This page explains how PowerSTIG composite resources map to DISA STIG content and how those resources compile into MOF files.
 
-## Organizational Settings
+Each supported product in PowerSTIG is represented by a DSC composite resource.
 
-The organizational settings process is not yet as elegant as we would like, but it is functional.
-Each STIG is provided with a default organizational settings file that we generate by using the max value in a range.
-You can take that file from the module and update the settings with your local values.
+For example, support for the **Windows 11 Client STIG** is exposed through the **`WindowsClient`** resource.
 
-If you look inside of the PowerStig module, you will see a StigData\Processed folder.
-Inside that folder is a list of all the STIG's that we currently have processed.
-Each file has an associated org.defaut.xml file that contains the default list of organizational settings.
-Copy this file to a central location and update the value element of each rule.
-
-**NOTICE** the comment above each rule in the organizational settings file.
-That comment is enforced when you compile the configuration.
-If you provide a value that will test false, PowerSTIG will throw an error to identify the non-compliant setting.
-
-Once that file is updated, save it and reference it in all of your enterprise configurations.
-This will accelerate the PowerSTIG onboarding process.
-Here is a sample DSC scriptblock to demonstrate how you can use a centralized file.
-Notice that the file is specific to individual STIG version.
-With each new version of the STIG, we will release a new corresponding org settings file.
-The list doesn't change very often, but it can change.
-You will need to incorporate this change into your release process.
+### Example
 
 ```powershell
-    WindowsServer BaseLine
+Configuration PowerStig
+{
+    Import-DscResource -ModuleName PowerStig -ModuleVersion 4.28.0
+
+    WindowsClient 11Baseline
     {
-        OsVersion   = '2012R2'
-        OsRole      = 'MS'
-        StigVersion = '2.13'
-        OrgSettings = "\\Share\PowerSTIG\2012R2-MS-2.13.orgsettings.xml"
+        StigVersion = "2.5"
+        OsVersion   = "11"
     }
+}
+
+. PowerStig -OutputPath "c:\class\mof"
 ```
 
-## Exception
+This compiles a MOF file to the output path. The MOF can then be applied to enforce the selected STIG baseline.
 
-Exceptions in PowerSTIG are injected into the list of Rules before they are returned to the composite to be compiled into a MOF.
-The reason for this is that when an exception is added to a configuration, we update the title of the rule.
-This allows us to quickly identify any rule exceptions for a server and across the enterprise with central reporting.
-In this following example we will look at Rule 'V-1075'.
-If we compile a MOF with no exception.
+You can include multiple resources in one configuration (for example, WindowsClient + Edge + Adobe).
+
+## MOF Inspection Tool
+
+There is also a .NET UI utility for viewing MOF files created with PowerSTIG.
+
+- GitHub Page: [Mof Inspector](https://github.com/MrasmussenGit/PowerStigConverterUI)
+- Download: [Mof Inspector x64](https://github.com/MrasmussenGit/PowerStigConverterUI/releases/download/NewRelease/PowerStigConverterUIx64.exe.zip)
+
+The executable is not code signed, so it carries Mark of the Web metadata. Windows may show a warning when launching it.
+
+If you want to avoid this warning entirely, compile and publish the solution yourself.
+
+## Version Alignment Requirements
+
+The module version in `-ModuleVersion` must exist on the machine compiling the configuration.
 
 ```powershell
-    WindowsServer BaseLine
-    {
-        OsVersion   = '2012R2'
-        OsRole      = 'MS'
-        StigVersion = '2.13'
-    }
+Import-DscResource -ModuleName PowerSTIG -ModuleVersion 4.28.0
 ```
 
-The following MOF shows ResourceID is a registry rule with a low severity.
-Also notice that the ValueData is set to '0'.
+If that version is not installed, install it or update your configuration to a version that is present.
 
-```exe
-ResourceID = "[xRegistry][V-1075][low][Display Shutdown Button]::[WindowsServer]BaseLine";
- ValueName = "ShutdownWithoutLogon";
- Key = "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System";
- Ensure = "Present";
- Force = True;
- SourceInfo = "C:\\PowerSTIG\\2.2.0.0\\DSCResources\\Resources\\windows.xRegistry.ps1::12::9::xRegistry";
- ValueType = "DWord";
- ModuleName = "xPSDesiredStateConfiguration";
- ValueData = {
-    "0"
-};
- ```
+## Selecting the Correct `StigVersion`
 
-Now if we have an application that fails when this rule is applied per the STIG, we can add an exception.
-The following example shows how you would add an exception for V-1075.
-**NOTE** we are actively working to make this entry much simpler in an upcoming release.
-Our goal is to end up with Exception = @{'V-1075'= '1'}, but for now the follow format has to be used.
+The `StigVersion` for a resource (for example, `WindowsClient`) must match STIG data available in the installed PowerSTIG module.
+
+For example, with PowerSTIG **4.28.0**, inspect:
+
+```text
+C:\Program Files\WindowsPowerShell\Modules\PowerSTIG\4.28.0\StigData\Processed\
+```
+With each PowerSTIG release, the module path changes (for example, 4.28.0, 4.29.0, and so on).
+
+If multiple versions of a DSC resource are available (for example, v2.4 and v2.5), use the latest approved version for your environment.
+
+For more information about working with PowerSTIG versions:
+- [Get Version Info](GetVersionInfo)
+
+## How Composite Resources Are Used
+
+Composite resources expose a focused set of properties you populate in your DSC configuration.
+
+To view available technologies and versions:
 
 ```powershell
-    WindowsServer BaseLine
-    {
-        OsVersion   = '2012R2'
-        OsRole      = 'MS'
-        StigVersion = '2.13'
-        Exception   = @{'V-1075'= @{'ValueData'='1'} }
-    }
+Import-Module PowerStig
+Get-Stig -Technology WindowsClient
 ```
 
-Notice the ResourceId title has been updated with '[Exception]' and the ValueData has been updated with the value of 1.
-This is the heart of the exception process.
-Without updating the ValueData, DSC will report the setting as non-compliant.
-Without updating the title, we would not be able to distinguish between a default value and an exception to policy.
-Having all this data in the MOF enables a lot of really interesting reporting options from cheating STIG checklists, to OMS and PowerBI integration.
-
-```exe
-ResourceID = "[xRegistry][V-1075][low][[Exception]Display Shutdown Button]::[WindowsServer]BaseLine";
- ValueName = "ShutdownWithoutLogon";
- Key = "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System";
- Ensure = "Present";
- Force = True;
- SourceInfo = "C:\\PowerSTIG\\2.2.0.0\\DSCResources\\Resources\\windows.xRegistry.ps1::12::9::xRegistry";
- ValueType = "DWord";
- ModuleName = "xPSDesiredStateConfiguration";
- ValueData = {
-    "1"
-};
-```
-
-## Skip Rule / Type
-
-Just like with an exception, you can enter a rule to completly skip checking it.
-At first thought, that may not seem like a good idea.
-As we added more STIGs and compiled a MOF from multiple composites, we discovered some STIGs had conflicting settings.
-This is a problem for DSC since you cannot have conflicting settings as the compiler will throw an exception.
-
-We added the SkipRule as a way to convert a rule from it's original type to a non-conflicting type.
-This allows us to keep track of the setting, but allows you to decide which STIG rule will be applied.
-Using the same sample from above, no skip rules are provided to the following configuration:
+Example output for WindowsClient (Windows 11 shown):
 
 ```powershell
-    WindowsServer BaseLine
-    {
-        OsVersion   = '2012R2'
-        OsRole      = 'MS'
-        StigVersion = '2.13'
-    }
+Technology        : WindowsClient
+TechnologyVersion : 11
+TechnologyRole    : 
+Version           : 2.4
+RuleList          : {}
+
+Technology        : WindowsClient
+TechnologyVersion : 11
+TechnologyRole    : 
+Version           : 2.5
+RuleList          : {}
 ```
 
-Results in the following MOF.
-The ResourceID is a registry rule with a low severity and the ValueData is set to '0'.
+In your configuration, use one of the available versions shown above (for example, `2.4` or `2.5`).
 
-```exe
-ResourceID = "[xRegistry][V-1075][low][Display Shutdown Button]::[WindowsServer]BaseLine";
- ValueName = "ShutdownWithoutLogon";
- Key = "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System";
- Ensure = "Present";
- Force = True;
- SourceInfo = "C:\\PowerSTIG\\2.2.0.0\\DSCResources\\Resources\\windows.xRegistry.ps1::12::9::xRegistry";
- ValueType = "DWord";
- ModuleName = "xPSDesiredStateConfiguration";
- ValueData = {
-    "0"
-};
- ```
+When the configuration runs:
 
-Now if we determine that another STIG we want to apply to this node sets this same registry key to 3, then we will get an error.
-To avoid the error, we enter the rule to skip and rerun the configuration.
+1. PowerShell compiles the configuration.
+2. A MOF file is generated (`localhost.mof` or `<NodeName>.mof`).
+3. DSC applies the resulting resource definitions to the target node.
+
+## Example Configuration (with `Node` and `PSDscResources`)
 
 ```powershell
-    WindowsServer BaseLine
+Configuration PowerStig
+{
+    Import-DscResource -ModuleName PowerStig -ModuleVersion 4.27.0
+    Import-DscResource -ModuleName PSDscResources -ModuleVersion 2.12.0.0
+
+    Node localhost
     {
-        OsVersion   = '2012R2'
-        OsRole      = 'MS'
-        StigVersion = '2.13'
-        SkipRule    = 'V-1075'
+        WindowsClient 11Baseline
+        {
+            StigVersion = "2.4"
+            OsVersion   = "11"
+        }
     }
+}
+
+. PowerStig -OutputPath "c:\someFolder"
 ```
 
-Now V-1075 has been passed to the Script resource instead of the Registry resource.
-In the future we will build a resource to handle this better and also because the script resource will not be allowed with device guard when enabled.
+Two notable items in this example:
 
-```exe
-ResourceID = "[Script][V-1075][low][[Skip]Display Shutdown Button]::[WindowsServer]BaseLine";
- GetScript = "\n            Return @{\n                'Result' = Get-ResourceTitle -Rule $rule\n            }\n        ";
- TestScript = "\n            return $true\n        ";
- SourceInfo = "C:\\PowerSTIG\\2.2.0.0\\DSCResources\\Resources\\windows.Script.skip.ps1::8::5::Script";
- SetScript = " ";
- ModuleName = "PSDesiredStateConfiguration";
+- `PSDscResources` provides standard DSC resources and is only needed when your configuration uses them.
+- `Node {}` defines the target node and controls MOF naming (`localhost.mof` or `<NodeName>.mof`).
+
+## Processed STIG Data and MOF Generation
+
+PowerSTIG ships with pre-processed STIG XML data files that drive resource generation.
+
+Example path for Windows 11 STIG v2.5 in PowerSTIG 4.28.0:
+
+```text
+C:\Program Files\WindowsPowerShell\Modules\PowerSTIG\4.28.0\StigData\Processed\WindowsClient-11-2.5.xml
 ```
 
-To skip multiple rules a string array will be required:
+A rule entry in the processed XML includes a `dscresource` attribute that indicates which DSC resource implementation will enforce that setting during MOF generation.
+
+Current process:
+
+- DISA releases updated STIG content.
+- PowerSTIG converts XCCDF source into DSC-friendly XML.
+- Converted XML is added to `StigData\Processed` and used during MOF compilation.
+
+For a full list of supported products, see [Supported STIGs](SupportedStigs).
+
+## Windows 11 with .NET Example
+
 ```powershell
-    WindowsServer BaseLine
+Configuration PowerStig
+{
+    Import-DscResource -ModuleName PowerStig -ModuleVersion 4.27.0
+    Import-DscResource -ModuleName PSDscResources -ModuleVersion 2.12.0.0
+
+    Node localhost
     {
-        OsVersion   = '2012R2'
-        OsRole      = 'MS'
-        StigVersion = '2.13'
-        SkipRule    = @('V-1075','V-1076')
+        WindowsClient 11Baseline
+        {
+            StigVersion = "2.4"
+            OsVersion   = "11"
+            SkipRule    = 'V-253261', 'V-253445'
+        }
+
+        DotNetFramework 4Baseline
+        {
+            StigVersion      = "2.7"
+            FrameworkVersion = "4"
+        }
     }
+}
+
+. PowerStig -OutputPath "c:\someFolder"
 ```
 
+This produces `localhost.mof` containing settings for both Windows 11 and .NET baselines.
 
+## External Reference
 
-Everything described in this page applies to every composite in the PowerStig module.
-As the DSC platform evolves and new technologies are born, we hope to evolve with them.
-
-If you encounter any issues with any of these samples in any of the composite resources, please open an issue so that we can address it as soon as possible. IF you have any thought on how we can do this better or want to provide a resource to better support this scenario, please open an issue so that we can discuss it.
+- [DISA STIG Library](https://www.cyber.mil/stigs/downloads)
