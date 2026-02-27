@@ -4,6 +4,7 @@
 * [Customizing Rules][CustomizingRules]
 * [Organizational Settings][orgSettings]
 * [Applying MOFs][Applying-Mofs]
+
 * <details>
   <summary>Composite Resources</summary>
 
