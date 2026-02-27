@@ -25,6 +25,7 @@
   * [WindowsDnsServer][windowsdnsserver]
   * [WindowsFirewall][windowsfirewall]
   * [WindowsServer][windowsserver]
+* [Stig Coverage Summary][StigCoverageSummary]
 * [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
 * [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
 * [Backup and Revert Settings][Backup-and-Revert]
@@ -32,6 +33,7 @@
   * [HardCodedRule Examples][hardcodedexamples]
 
 
+[StigCoverageSummary]:                               https://github.com/microsoft/PowerStig/wiki/stigcoveragesummary      
 [Applying-Mofs]:                                     https://github.com/Microsoft/PowerStig/wiki/ApplyingMofToEndpoints
 [orgSettings]:                                       https://github.com/Microsoft/PowerStig/wiki/WhatAreOrganizationalSettings
 [CustomizingRules]:                                  https://github.com/Microsoft/PowerStig/wiki/CustomizingRules
