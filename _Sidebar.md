@@ -1,6 +1,7 @@
 # PowerStig
 
 * [Home][home]
+* [Customizing Rules][CustomizingRules]
 * Composite Resources
   * [Adobe][adobe]
   * [Chrome][chrome]
@@ -22,20 +23,16 @@
   * [WindowsDnsServer][windowsdnsserver]
   * [WindowsFirewall][windowsfirewall]
   * [WindowsServer][windowsserver]
-* [What are Organizational Settings][orgSettings]
 * [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
 * [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
 * [Backup and Revert Settings][Backup-and-Revert]
 * [PowerSTIG Archive Log][powerstigarchivelog]
   * [HardCodedRule Examples][hardcodedexamples]
-* [PowerSTIG with Azure Automation][powerstigwithazureautomation]
-* [STIG Caveats][stigcaveats]
-  * [SqlServer][sqlservercaveats]
-* [STIG Coverage Summary][stigcoveragesummary]
 
 
 
 [orgSettings]:                                       https://github.com/Microsoft/PowerStig/wiki/WhatAreOrganizationalSettings
+[CustomizingRules]:                                 https://github.com/Microsoft/PowerStig/wiki/CustomizingRules
 [home]:                                              https://github.com/Microsoft/PowerStig/wiki/home
 [WhatIsaPowerShellModule]:                           https://github.com/Microsoft/PowerStig/wiki/WhatIsAPowerShellModule
 [compositeresources]:                                https://github.com/Microsoft/PowerStig/wiki/whatIsACompositeResource
