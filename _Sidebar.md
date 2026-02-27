@@ -32,9 +32,9 @@
   </details>
 
 * <details>
-  <summary>Stig Coverage Summary</summary>
+  <summary>Stig Coverage</summary>
 
-  * [Stig Coverage][StigCoverageSummary]
+  * [Stig Coverage Summary][StigCoverageSummary]
   * [Adobe-AcrobatPro-2.1][AdobeAcrobatPro21]
   * [Adobe-AcrobatReader-1.6][AdobeAcrobatReader16]
   * [Adobe-AcrobatReader-2.1][AdobeAcrobatReader21]
