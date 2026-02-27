@@ -26,43 +26,39 @@ We can see above the AdobeApp parameter is REQUIRED (not surrounded by []) while
 ``` powershell
 Configuration myConfig
 {
-    Import-DscResource -Name Adobe
+    Import-DscResource -ModuleName PowerStig
     Adobe AdobeBaseline
     {
         AdobeApp = 'AcrobatReader'
     }
 }
 
-myConfig # calls the configuration above that creates the output structure
+. myConfig -OutputPath "c:\temp" # calls the configuration and creates a .mof file at the output location if output location is provided (optional)
 ```
 
-```text
-the node {} block of a PowerShell DSC v2 Configuration is optional.  When ommited, DSC implicitly injects a node named localhost.
-```
 
-```text
-Compiled output structure
-myConfig/   (directory name derived from the configuration name)
-└─ localhost.mof   (implicitly generated localhost when the Node block is omitted)
-```
+The above script assumes you have a c:\temp directory and that you have PowerSTIG installed.
 
-Adding the PowerStig version assists in determining if/when upgrades are needed
+Copy and paste the above configuration scipt into the PowerShell ISE or any IDE that supports PowerShell, and run it.  The result will be a .mof file named localhost.mof that contains 26 rules that are automated (Adobe Reader v2.1 ).
+
+Below is a configuration that includes the version of the STIG you are using to configure your endpoint.  To find out how to determine version/s you have available, see [GetVersionInfo](GetVersionInfo)
 ```powershell
 Configuration myConfig
 {
-    Import-DscResource -Name Adobe
+    Import-DscResource -ModuleName PowerStig
     Adobe AdobeBaseline
     {
-        AdobeApp    = 'AcrobatReader'
+        AdobeApp = 'AcrobatReader'
         StigVersion = [Version]'2.1'
     }
 }
 
-```
+. myConfig -OutputPath "c:\temp"
 
+```
 A more complete example, including optional organizational settings.  For more information on organization settings see [Organizational Settings](WhatAreOrganizationalSettings)
 
-in this example you populare the $MyOrgAdobeSettings hashtable prior to using the variable in the configuration.  A typical example would be
+in this example you populare the $MyOrgAdobeSettings hashtable prior to using the variable in the configuration.  This example also includes SkipRules, which is a list of rules within that particular STIG that will NOT be processed.  You would replace the xxxxxx below with the actual v number for the rule.
 ```powershell
 
 $MyOrgAdobeSettings = @{
@@ -71,19 +67,19 @@ $MyOrgAdobeSettings = @{
 Configuration myConfig
 {
     Import-DscResource -Name Adobe
-    Adobe AdobeBaseline
+    Adobe AdobePro
     {
-        AdobeApp    = 'AcrobatReader'
+        AdobeApp    = 'AcrobatPro'
         StigVersion = [Version]'2.1'
         OrgSettings = $MyOrgAdobeSettings
-        SkipRule    = @('ADOBE-00-000001')
+        SkipRule = 'V-xxxxxx', 'V-xxxxxx'
     }
-}
-    Adobe AdobeBaseline {
+
+    Adobe AdobeReader {
         AdobeApp    = 'AcrobatReader'
         StigVersion = [Version]'1.6'
         OrgSettings = $MyOrgAdobeSettings
-        SkipRule    = @('ADOBE-00-000001')
+        SkipRule = 'V-xxxxxx', 'V-xxxxxx'
     }
 
 ```

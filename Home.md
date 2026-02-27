@@ -1,61 +1,63 @@
+# What Is PowerSTIG?
 
-# What is PowerStig?
+**PowerSTIG** is a PowerShell module published to the PowerShell Gallery and updated on a quarterly cadence. It provides a collection of **PowerShell DSC (v2) composite resources** for applying **DISA STIG security baselines**.
 
-**PowerSTIG** is a PowerShell module, updated on a quarterly cadence and published to the PowerShell Gallery, that provides a collection of **PowerShell DSC (v2) composite resources** for applying **DISA STIG security baselines**.
+As a PowerSTIG consumer, your primary task is to use these composite resources in your PowerShell DSC configuration files. You do not need to manage individual STIG rules directly—PowerSTIG abstracts that complexity so you can apply security baselines declaratively and consistently.
 
-As a consumer of PowerSTIG, you only need to understand how to **use these composite DSC resources** within your configuration files to enforce the desired security settings. PowerSTIG abstracts the complexity of individual STIG rules, allowing you to apply comprehensive security baselines declaratively and consistently.
-
-For readers who are interested in how PowerSTIG works under the hood, the **implementation and structure of PowerShell DSC composite resources** are covered in this text.
-
-
+If you want to go deeper, here are links to explain the implementation and structure of the composite resources that PowerSTIG uses under the hood.
 
 For more information:
 - [What is a PowerShell Module](https://learn.microsoft.com/en-us/powershell/scripting/developer/module/understanding-a-windows-powershell-module?view=powershell-7.5).
 - [What is a PowerShell DSC Resource (v2)](https://learn.microsoft.com/en-us/powershell/dsc/concepts/resources/overview?view=dsc-3.0).
 - [What is a Composite Resource](https://learn.microsoft.com/en-us/powershell/dsc/resources/authoringresourcecomposite?view=dsc-1.1).
 
-## How to use PowerStig?
+## How to Install PowerSTIG
 
+PowerSTIG is published on [PowerShell Gallery](https://www.powershellgallery.com). To install it on an internet-connected Windows machine:
 
-1. **Install PowerStig** - PowerStig is a PowerShell module hosted on [PowershellGallery.com](https://www.powershellgallery.com).  You can install the PowerStig module with an internet connected Windows machine and following the steps below.
-   <ol type="a">
-     <li>Open PowerShell ISE or a PowerShell cmd prompt as an administrator (PowerShell v5)</li>
-     <li>In the script pane (top) in the ISE, or the cmd prompt, type "Install-Module -Name PowerStig" and run the script (F5).  This will install the PowerStig module in the default location.
-    <ol type="a">
-      <li><img src="images/InstallPowerStigISE.png" alt="Install PowerStig" /></li>
-    </ol>
-     </li>
-    <li>You may receive a warning about installing from an untrusted repository (PowerShellGallery.com).  Select Yes to continue.
-    <ol type="a">
-      <li><img src="images/UntrustedRepo.png" alt="Untrusted Repo" /></li>
-    </ol>
-     </li>
-     <li>Testing the install
-    <ol type="a">
-      <li>Using the PowerShell ISE or a PowerShell command prompt as administrator, type "Get-DscResource -Module PowerStig".  Run the command.  The output is a list DSC Resources included in that module, which equates to the actual products PowerStig supports.  T </li>
-      <li><img src="images/Get-DscResource.png" alt="Get-DscResource" /></li>
-    </ol>
-  </li>
-   
-   </ol>
+1. Open PowerShell ISE or a PowerShell command prompt **as Administrator** (PowerShell v5).
+2. Run the install command:
 
-   
-2. Build the project
-   <ol type="a">
-     <li>Restore packages</li>
-     <li>Compile solution</li>
-     <li>Review build output</li>
-   </ol>
+    ```powershell
+    Install-Module -Name PowerStig
+    ```
 
+3. If prompted about an untrusted repository, select **Yes** to continue.
+4. Confirm the module was installed under:
+
+    ```text
+    C:\Program Files\WindowsPowerShell\Modules\PowerSTIG
+    ```
+
+5. Validate the installation by running:
+
+    ```powershell
+    Get-DscResource -Module PowerStig
+    ```
+
+    This command lists the DSC resources included in the module (the products PowerSTIG supports).
+    - Once PowerSTIG is installed, you can compile PowerShell DSC configurations referencing PowerSTIG DSC resources (Windows 11, MS Edge, etc.) on **The machine that has PowerSTIG installed**.  PowerSTIG must be installed to compile configurations (create MOF files).
+
+Install command example:
+<img src="images/InstallPowerStigISE.png" alt="Install PowerStig" />
+
+Untrusted repository prompt:
+<img src="images/UntrustedRepo.png" alt="Untrusted Repo" />
+
+Installed module location example:
+<img src="images/ModuleLocation.png" alt="Module Location" />
+
+Validation command output example:
+<img src="images/Get-DscResource.png" alt="Get-DscResource" />
 
 ## PowerSTIG DSC Composite Resources
 
-Each supported **product** in PowerSTIG is implemented as its own **DSC composite resource**.  
-For example, because PowerSTIG supports the **Windows 11 Client STIG** (created by DISA), the PowerSTIG module includes a corresponding **`WindowsClient`** composite resource.
+Each supported **product** in PowerSTIG is represented by its own **DSC composite resource**.
+For example, because PowerSTIG supports the **Windows 11 Client STIG** (published by DISA), the PowerSTIG module includes a corresponding **`WindowsClient`** composite resource.
 
-When you create DSC configuration files for your devices, you reference these composite resources to apply the associated security settings. Each composite resource internally references **compiled STIG data** stored in PowerSTIG’s *processed* data directory.  This is the data that is updated quarterly.
+When you author a DSC configuration, you reference these composite resources directly. Internally, each resource uses **compiled STIG data** from PowerSTIG’s *processed* data directory, updated on a quarterly cadence.
 
-As a result, this simple DSC configuration: 
+In practice, a simple configuration looks like this:
 ```powershell
 Configuration PowerStig
 {
@@ -70,16 +72,30 @@ Configuration PowerStig
 . PowerStig -OutputPath "c:\class\mof"
 ```
 
-Produces a **MOF file** (the line . PowerStig -OutputPath "c:\class\mof" runs the configuration and produces a .mof file in the OutputPath.  The .mof file is the file that can be applied to target devices to enforce **hundreds of security settings** defined by the **DISA STIG**.
-A typical configuration file can contain hundreds of settings, from Files must exist/not exist, to registry settings, to adding Windows features, and so on.  
-The generated MOF file is **human‑readable**, allowing you to open it with a text editor (such as Notepad) to inspect exactly which settings will be applied **before enforcement**.
-There is a .Net utility (Mof Inspector)for viewing the contents of the .mof files created by PowerStig.  The x64 executable is located [here on github.com]https://github.com/MrasmussenGit/MofInspector/releases/download/v-1.0.0.9/MofInspector.zip  
+This generates a **MOF file**. The line `. PowerStig -OutputPath "c:\class\mof"` compiles the configuration and writes the `.mof` file to the specified output path.
+
+That MOF can then be applied to target devices to enforce **hundreds of security settings** defined by the **DISA STIG (Windows 11 Client)**. Typical settings include file state, registry configuration, and Windows feature configuration.
+
+You can then add additional DSC Resources such as Adobe, Edge, etc into a single configuration.
+
+The MOF is **human-readable**, so you can review it in a text editor (for example, Notepad) before enforcement.
+
+There is also a .NET UI utility for viewing MOF files created with PowerSTIG.
+
+- GitHub Page: [Mof Inspector](https://github.com/MrasmussenGit/PowerStigConverterUI)
+- Download: [Mof Inspector x64](https://github.com/MrasmussenGit/PowerStigConverterUI/releases/download/NewRelease/PowerStigConverterUIx64.exe.zip)
+
+The executable is not code signed, so it will carry the Mark of the Web. This is a Windows security feature that flags files downloaded from the internet, and you may see a warning when launching the executable.
+
+If you want to avoid this warning, compile and publish the solution yourself.
+
+You can view DISA STIGs, for example the Microsoft Windows 11 STIG (v2.6 as of this writing) at the location below. 
+- [DISA STIG Library](https://www.cyber.mil/stigs/downloads)
 
 
 ### Version Alignment Requirements
 
 The PowerSTIG module version referenced by `-ModuleVersion` (for example, **PowerSTIG 4.28.0**) **must be installed** on the machine running the configuration. If that version is not present, either install it or update the configuration to reference the version currently installed on your system.
-
 
 ```powershell
 Import-DscResource -ModuleName PowerSTIG -ModuleVersion 4.28.0
@@ -87,16 +103,15 @@ Import-DscResource -ModuleName PowerSTIG -ModuleVersion 4.28.0
 
 ## Selecting the Correct `StigVersion`
 
-The `StigVersion` specified for the **`WindowsClient`** DSC resource must correspond to a **STIG version that exists within the installed PowerSTIG module**.
+The `StigVersion` you specify for the **`WindowsClient`** DSC resource must match a **STIG version available in the installed PowerSTIG module**.
 
-For example, in **PowerSTIG version 4.28.0**, the latest supported **Windows 11 Client STIG** version is **2.5**. This can be verified by inspecting the *Processed* STIG data directory:
+For example, in **PowerSTIG version 4.28.0**, the latest supported **Windows 11 Client STIG** version is **2.5**. You can verify this by inspecting the *Processed* STIG data directory:
 
 ```text
 C:\Program Files\WindowsPowerShell\Modules\PowerSTIG\4.28.0\StigData\Processed\
 ```
 
-PowerStig version 4.28.0 also contains WindowsClient 11 v2.4, as you can see if you navigate to the Processed directory, but in most cases you want to use the latest (highest version), of a particular STIG
-
+PowerSTIG version 4.28.0 also contains WindowsClient 11 v2.4. In most cases, you should use the latest (highest) available version for a given STIG.
 
 ---
 
@@ -104,12 +119,14 @@ PowerStig version 4.28.0 also contains WindowsClient 11 v2.4, as you can see if 
 
 Each composite resource included with PowerSTIG—such as **`WindowsClient`** or **`DotNetFramework`**—exposes a **small, focused set of properties** that you populate in your configuration file.
 
-For example, the `WindowsClient` composite resource requires the `OSVersion` property. Once you include the resource and supply the required properties, you invoke the configuration **just like a PowerShell function**.  You do have to have the proper values populated.  You can query a machine with PowerStig installed for a set of values
+For example, the `WindowsClient` composite resource requires the `OSVersion` property. After you include the resource and provide the required properties, you invoke the configuration **just like a PowerShell function**.
+
+To discover valid values, query a machine with PowerSTIG installed:
 ```powershell
 Import-Module PowerStig
 Get-Stig -ListAvailable
 ```
-Here are the values for WindowsClient (just grabbing Windows 11 here, not Windows 10)
+Example output for WindowsClient (Windows 11 shown):
 ```powershell
 Technology        : WindowsClient
 TechnologyVersion : 11
@@ -124,7 +141,7 @@ Version           : 2.5
 RuleList          : {}
 ```
 
-When the configuration is invoked:
+When the configuration runs:
 
 1. PowerShell **compiles** the configuration.
 2. A **MOF file** is generated:
@@ -154,22 +171,19 @@ Configuration PowerStig
 . PowerStig -OutputPath "c:\someFolder"
 ```
 
-
-
 ## Processed STIG Data and MOF Generation
 
-The PowerSTIG module ships with pre‑processed STIG data in XML format, one compiled xml file for each PowerStig DSC Resource and version. For example, with PowerSTIG version **4.28.0**, the Windows 11 Client STIG (v2.5) data is located at:
+The PowerSTIG module ships with pre‑processed STIG data in XML format, one compiled xml file for each PowerSTIG DSC Resource and version. For example, with PowerSTIG version **4.28.0**, the Windows 11 Client STIG (v2.5) data is located at:
 
 ```text
 C:\Program Files\WindowsPowerShell\Modules\PowerSTIG\4.28.0\StigData\Processed\WindowsClient-11-2.5.xml
 ```
 Below is an example of a **single rule** from the processed STIG XML file.
 
-Notice the attribute **`dscresource="RegistryPolicyFile"`** on the `<Rule>` element.  
+Notice the attribute **`dscresource="RegistryPolicyFile"`** on the `<Rule>` element.
 This attribute indicates **which DSC resource implementation** PowerSTIG will ultimately use to enforce the setting when the configuration is compiled into a MOF file and applied by DSC.
 
 In this case, the rule is implemented using a **registry-based DSC resource**, meaning the enforcement of this STIG requirement is accomplished by configuring a specific registry value on the target system.
-
 
 ```xml
 <Rule id="V-253358" severity="medium" conversionstatus="pass" title="SRG-OS-000095-GPOS-00049" dscresource="RegistryPolicyFile">
@@ -210,12 +224,11 @@ In this case, the rule is implemented using a **registry-based DSC resource**, m
   <ValueType>Dword</ValueType>
 </Rule>
 ```
-The above is one rule (surrounded by the <Rule></Rule> block).    As an example, the WindowsClient PowerStig DSC resource contains
-
+The example above shows one rule (the full `<Rule>...</Rule>` block) from the processed XML.
 
 For a full list of supported products see [Supported STIGs](SupportedStigs)
 
-## Windows 11 with DotNet Configuration Example
+## Windows 11 with .NET Configuration Example
 ```powershell
 Configuration PowerStig
 {
@@ -241,5 +254,6 @@ Configuration PowerStig
 
 . PowerStig -OutputPath "c:\someFolder"
 ```
-The above configuration (when run) will output a file named localhost.mof (localhost is from the Node localhost).  This mof will contain hundreds of security settings for a Windows 11 client with dotnet
+When run, the configuration above outputs `localhost.mof` (from `Node localhost`). This MOF contains hundreds of security settings for a Windows 11 client with .NET.
+        {
 
