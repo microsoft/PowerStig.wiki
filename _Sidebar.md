@@ -2,6 +2,7 @@
 
 * [Home][home]
 * [Customizing Rules][CustomizingRules]
+* [Organizational Settings][orgSettings]
 * Composite Resources
   * [Adobe][adobe]
   * [Chrome][chrome]

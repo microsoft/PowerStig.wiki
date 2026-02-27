@@ -1,4 +1,4 @@
-# What Is PowerSTIG?
+# What Is PowerSTIG
 
 **PowerSTIG** is a PowerShell module published to the PowerShell Gallery and updated on a quarterly cadence. It provides **PowerShell DSC composite resources** for applying **DISA STIG security baselines**.
 
