@@ -170,7 +170,10 @@ Configuration PowerStig
 
 . PowerStig -OutputPath "c:\someFolder"
 ```
+Two additional items in the example are `PSDscResources` and the `Node {}` block.
 
+- `PSDscResources` - A Microsoft-supported PowerShell module that provides standard DSC resources. Importing it is optional and only needed when your configuration uses resources from that module.
+- `Node {}` block - Defines the target node for compilation. This is usually `localhost`, but it can also be a remote computer name. The generated MOF file is named after the node (for example, `localhost.mof` or `<NodeName>.mof`). Using a node name other than `localhost` is a common way to prepare configurations for remote devices.
 ## Processed STIG Data and MOF Generation
 
 The PowerSTIG module ships with pre‑processed STIG data in XML format, one compiled xml file for each PowerSTIG DSC Resource and version. For example, with PowerSTIG version **4.28.0**, the Windows 11 Client STIG (v2.5) data is located at:
@@ -225,6 +228,11 @@ In this case, the rule is implemented using a **registry-based DSC resource**, m
 </Rule>
 ```
 The example above shows one rule (the full `<Rule>...</Rule>` block) from the processed XML.
+
+Current process:
+- DISA releases updated versions of the STIGs we support.
+- We convert the XCCDF source into PowerShell DSC-friendly XML.
+- We add the converted `.xml` file to the `Processed` folder, where it is referenced during MOF compilation.
 
 For a full list of supported products see [Supported STIGs](SupportedStigs)
 
