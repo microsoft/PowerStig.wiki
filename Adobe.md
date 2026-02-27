@@ -39,7 +39,7 @@ Configuration myConfig
 
 The above script assumes you have a c:\temp directory and that you have PowerSTIG installed.
 
-Copy and paste the above configuration scipt into the PowerShell ISE or any IDE that supports PowerShell, and run it.  The result will be a .mof file named localhost.mof that contains 26 rules that are automated (Adobe Reader v2.1 ).
+Copy and paste the above configuration scipt into the PowerShell ISE or any IDE that supports PowerShell, and run it.  The result will be a .mof file named localhost.mof that contains a number of rules based on the DSC resources that are automated.
 
 Below is a configuration that includes the version of the STIG you are using to configure your endpoint.  To find out how to determine version/s you have available, see [GetVersionInfo](GetVersionInfo)
 ```powershell
@@ -56,7 +56,7 @@ Configuration myConfig
 . myConfig -OutputPath "c:\temp"
 
 ```
-A more complete example, including optional organizational settings.  For more information on organization settings see [Organizational Settings](WhatAreOrganizationalSettings)
+A more complete example, including optional organizational settings.  For more information on organization settings see [Customizing Rules](CustomizingRules)
 
 in this example you populare the $MyOrgAdobeSettings hashtable prior to using the variable in the configuration.  This example also includes SkipRules, which is a list of rules within that particular STIG that will NOT be processed.  You would replace the xxxxxx below with the actual v number for the rule.
 ```powershell
