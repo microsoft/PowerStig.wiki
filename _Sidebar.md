@@ -3,6 +3,7 @@
 * [Home][home]
 * [Customizing Rules][CustomizingRules]
 * [Organizational Settings][orgSettings]
+* [Applying MOFs][Applying-Mofs]
 * Composite Resources
   * [Adobe][adobe]
   * [Chrome][chrome]
@@ -31,9 +32,9 @@
   * [HardCodedRule Examples][hardcodedexamples]
 
 
-
+[Applying-Mofs]:                                     https://github.com/Microsoft/PowerStig/wiki/ApplyingMofToEndpoints
 [orgSettings]:                                       https://github.com/Microsoft/PowerStig/wiki/WhatAreOrganizationalSettings
-[CustomizingRules]:                                 https://github.com/Microsoft/PowerStig/wiki/CustomizingRules
+[CustomizingRules]:                                  https://github.com/Microsoft/PowerStig/wiki/CustomizingRules
 [home]:                                              https://github.com/Microsoft/PowerStig/wiki/home
 [WhatIsaPowerShellModule]:                           https://github.com/Microsoft/PowerStig/wiki/WhatIsAPowerShellModule
 [compositeresources]:                                https://github.com/Microsoft/PowerStig/wiki/whatIsACompositeResource
