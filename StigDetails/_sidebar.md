@@ -1,240 +1,144 @@
-# PowerStig
-
-* [Home][home]
-* [Important DISA STIG Updates][disastigchanges]
-* [Getting Started][gettingstarted]
-  * [No existing DSC infrastructure][DscGettingStarted]
-* [Composite Resources][compositeresources]
-  * [Adobe][adobe]
-  * [Chrome][chrome]
-  * [DotnetFramework][dotnetFramework]
-  * [Edge][edge]
-  * [Firefox][firefox]
-  * [IisServer][iisServer]
-  * [IisSite][iisSite]
-  * [InternetExplorer][internetExplorer]
-  * [McAfee][mcAfee]
-  * [Office][office]
-  * [OracleJRE][oracleJRE]
-  * [RHEL][rhel]
-  * [SqlServer][sqlserver]
-  * [Ubuntu][ubuntu]
-  * [Vsphere][vsphere]
-  * [WindowsClient][windowsClient]
-  * [WindowsDefender][windowsDefender]
-  * [WindowsDnsServer][windowsdnsserver]
-  * [WindowsFirewall][windowsfirewall]
-  * [WindowsServer][windowsserver]
-
-* [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
-* [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
-* [PowerSTIG & DSC for Linux][PowerSTIG-&-Desired-State-Configuration-for-Linux]
-* [Backup and Revert Settings][Backup-and-Revert]
-* [PowerSTIG Archive Log][powerstigarchivelog]
-  * [HardCodedRule Examples][hardcodedexamples]
-* [PowerSTIG with Azure Automation][powerstigwithazureautomation]
-* [STIG Caveats][stigcaveats]
-  * [SqlServer][sqlservercaveats]
-* [STIG Coverage Summary][stigcoveragesummary]
   * [Adobe-AcrobatPro-2.1][AdobeAcrobatPro21]
   * [Adobe-AcrobatReader-1.6][AdobeAcrobatReader16]
   * [Adobe-AcrobatReader-2.1][AdobeAcrobatReader21]
-  * [DotNetFramework-4-2.3][DotNetFramework423]
-  * [DotNetFramework-4-2.4][DotNetFramework424]
-  * [FireFox-All-5.2][FireFoxAll52]
-  * [FireFox-All-6.5][FireFoxAll65]
-  * [Google-Chrome-2.8][GoogleChrome28]
-  * [Google-Chrome-2.9][GoogleChrome29]
-  * [IISServer-10.0-2.10][IISServer100210]
-  * [IISServer-10.0-2.9][IISServer10029]
-  * [IISServer-8.5-2.4][IISServer8524]
-  * [IISServer-8.5-2.5][IISServer8525]
-  * [IISSite-10.0-2.8][IISSite10028]
-  * [IISSite-10.0-2.9][IISSite10029]
-  * [IISSite-8.5-2.7][IISSite8527]
-  * [IISSite-8.5-2.8][IISSite8528]
-  * [InternetExplorer-11-2.2][InternetExplorer1122]
+  * [DotNetFramework-4-2.6][DotNetFramework426]
+  * [DotNetFramework-4-2.7][DotNetFramework427]
+  * [FireFox-All-6.6][FireFoxAll66]
+  * [FireFox-All-6.7][FireFoxAll67]
+  * [Google-Chrome-2.10][GoogleChrome210]
+  * [Google-Chrome-2.11][GoogleChrome211]
+  * [IISServer-10.0-3.5][IISServer10035]
+  * [IISServer-10.0-3.6][IISServer10036]
+  * [IISSite-10.0-2.13][IISSite100213]
+  * [IISSite-10.0-2.14][IISSite100214]
   * [InternetExplorer-11-2.5][InternetExplorer1125]
-  * [McAfee-8.8-VirusScan-5.16][McAfee88VirusScan516]
-  * [MS-Edge-1.7][MSEdge17]
-  * [MS-Edge-1.8][MSEdge18]
-  * [Office-365ProPlus-2.11][Office365ProPlus211]
-  * [Office-365ProPlus-2.12][Office365ProPlus212]
+  * [InternetExplorer-11-2.6][InternetExplorer1126]
+  * [MS-Edge-2.3][MSEdge23]
+  * [MS-Edge-2.4][MSEdge24]
+  * [Office-365ProPlus-3.3][Office365ProPlus33]
+  * [Office-365ProPlus-3.4][Office365ProPlus34]
   * [Office-Access2016-1.1][OfficeAccess201611]
-  * [Office-Excel2013-1.7][OfficeExcel201317]
+  * [Office-Access2016-2.1][OfficeAccess201621]
   * [Office-Excel2016-1.2][OfficeExcel201612]
+  * [Office-Excel2016-2.2][OfficeExcel201622]
   * [Office-OneNote2016-1.2][OfficeOneNote201612]
-  * [Office-Outlook2013-1.12][OfficeOutlook2013112]
-  * [Office-Outlook2013-1.13][OfficeOutlook2013113]
-  * [Office-Outlook2016-2.2][OfficeOutlook201622]
+  * [Office-OneNote2016-2.1][OfficeOneNote201621]
   * [Office-Outlook2016-2.3][OfficeOutlook201623]
-  * [Office-PowerPoint2013-1.6][OfficePowerPoint201316]
+  * [Office-Outlook2016-2.4][OfficeOutlook201624]
   * [Office-PowerPoint2016-1.1][OfficePowerPoint201611]
+  * [Office-PowerPoint2016-2.1][OfficePowerPoint201621]
   * [Office-Publisher2016-1.3][OfficePublisher201613]
+  * [Office-Publisher2016-2.1][OfficePublisher201621]
   * [Office-Skype2016-1.1][OfficeSkype201611]
-  * [Office-System2013-1.9][OfficeSystem201319]
-  * [Office-System2013-2.1][OfficeSystem201321]
-  * [Office-System2016-2.2][OfficeSystem201622]
-  * [Office-System2016-2.3][OfficeSystem201623]
-  * [Office-Visio2013-1.4][OfficeVisio201314]
-  * [Office-Word2013-1.6][OfficeWord201316]
+  * [Office-Skype2016-2.1][OfficeSkype201621]
+  * [Office-System2016-2.4][OfficeSystem201624]
+  * [Office-System2016-2.5][OfficeSystem201625]
   * [Office-Word2016-1.1][OfficeWord201611]
-  * [OracleJRE-8-1.5][OracleJRE815]
-  * [OracleJRE-8-2.1][OracleJRE821]
-  * [RHEL-7-3.13][RHEL7313]
+  * [Office-Word2016-2.1][OfficeWord201621]
+  * [OracleLinux-8-2.3][OracleLinux823]
+  * [OracleLinux-8-2.4][OracleLinux824]
+  * [OracleLinux-9-1.1][OracleLinux911]
   * [RHEL-7-3.14][RHEL7314]
-  * [SqlServer-2012-Database-1.19][SqlServer2012Database119]
-  * [SqlServer-2012-Database-1.20][SqlServer2012Database120]
-  * [SqlServer-2012-Instance-1.19][SqlServer2012Instance119]
-  * [SqlServer-2012-Instance-1.20][SqlServer2012Instance120]
-  * [SqlServer-2016-Instance-2.11][SqlServer2016Instance211]
-  * [SqlServer-2016-Instance-2.12][SqlServer2016Instance212]
-  * [Ubuntu-18.04-2.13][Ubuntu1804213]
+  * [RHEL-7-3.15][RHEL7315]
+  * [RHEL-9-2.3][RHEL923]
+  * [RHEL-9-2.7][RHEL927]
+  * [SqlServer-2016-Instance-3.5][SqlServer2016Instance35]
+  * [SqlServer-2016-Instance-3.6][SqlServer2016Instance36]
+  * [SqlServer-2022-Instance-1.2][SqlServer2022Instance12]
+  * [SqlServer-2022-Instance-1.3][SqlServer2022Instance13]
   * [Ubuntu-18.04-2.14][Ubuntu1804214]
-  * [Vsphere-6.5-2.2][Vsphere6522]
-  * [Vsphere-6.5-2.3][Vsphere6523]
-  * [WindowsClient-10-2.8][WindowsClient1028]
-  * [WindowsClient-10-2.9][WindowsClient1029]
-  * [WindowsClient-11-1.5][WindowsClient1115]
-  * [WindowsClient-11-1.6][WindowsClient1116]
-  * [WindowsDefender-All-2.3][WindowsDefenderAll23]
-  * [WindowsDefender-All-2.4][WindowsDefenderAll24]
-  * [WindowsDnsServer-2012R2-2.4][WindowsDnsServer2012R224]
+  * [Ubuntu-18.04-2.15][Ubuntu1804215]
+  * [WindowsClient-10-3.5][WindowsClient1035]
+  * [WindowsClient-10-3.6][WindowsClient1036]
+  * [WindowsClient-11-2.5][WindowsClient1125]
+  * [WindowsClient-11-2.6][WindowsClient1126]
+  * [WindowsDefender-All-2.6][WindowsDefenderAll26]
+  * [WindowsDefender-All-2.7][WindowsDefenderAll27]
   * [WindowsDnsServer-2012R2-2.5][WindowsDnsServer2012R225]
+  * [WindowsDnsServer-2012R2-2.7][WindowsDnsServer2012R227]
   * [WindowsFirewall-All-2.1][WindowsFirewallAll21]
   * [WindowsFirewall-All-2.2][WindowsFirewallAll22]
-  * [WindowsServer-2012R2-DC-3.3][WindowsServer2012R2DC33]
-  * [WindowsServer-2012R2-DC-3.4][WindowsServer2012R2DC34]
-  * [WindowsServer-2012R2-MS-3.3][WindowsServer2012R2MS33]
-  * [WindowsServer-2012R2-MS-3.4][WindowsServer2012R2MS34]
-  * [WindowsServer-2016-DC-2.7][WindowsServer2016DC27]
-  * [WindowsServer-2016-DC-2.8][WindowsServer2016DC28]
-  * [WindowsServer-2016-MS-2.7][WindowsServer2016MS27]
-  * [WindowsServer-2016-MS-2.8][WindowsServer2016MS28]
-  * [WindowsServer-2019-DC-2.8][WindowsServer2019DC28]
-  * [WindowsServer-2019-DC-2.9][WindowsServer2019DC29]
-  * [WindowsServer-2019-MS-2.8][WindowsServer2019MS28]
-  * [WindowsServer-2019-MS-2.9][WindowsServer2019MS29]
-  * [WindowsServer-2022-DC-1.4][WindowsServer2022DC14]
-  * [WindowsServer-2022-DC-1.5][WindowsServer2022DC15]
-  * [WindowsServer-2022-MS-1.4][WindowsServer2022MS14]
-  * [WindowsServer-2022-MS-1.5][WindowsServer2022MS15]
-
-[home]:                                              https://github.com/Microsoft/PowerStig/wiki/home
-[disastigchanges]:                                   https://github.com/Microsoft/PowerStig/wiki/DisaStigChanges
-[compositeresources]:                                https://github.com/Microsoft/PowerStig/wiki/CompositeResources
-[gettingstarted]:                                    https://github.com/Microsoft/PowerStig/wiki/GettingStarted
-[adobe]:                                             https://github.com/Microsoft/PowerStig/wiki/Adobe
-[chrome]:                                            https://github.com/Microsoft/PowerStig/wiki/Chrome
-[dotnetFramework]:                                   https://github.com/Microsoft/PowerStig/wiki/DotnetFramework
-[edge]:                                              https://github.com/Microsoft/PowerStig/wiki/Edge
-[firefox]:                                           https://github.com/Microsoft/PowerStig/wiki/firefox
-[iisServer]:                                         https://github.com/Microsoft/PowerStig/wiki/IisServer
-[iisSite]:                                           https://github.com/Microsoft/PowerStig/wiki/IisSite
-[internetExplorer]:                                  https://github.com/Microsoft/PowerStig/wiki/InternetExplorer
-[mcafee]:                                            https://github.com/Microsoft/PowerStig/wiki/Mcafee
-[office]:                                            https://github.com/Microsoft/PowerStig/wiki/Office
-[oracleJRE]:                                         https://github.com/Microsoft/PowerStig/wiki/OracleJRE
-[rhel]:                                              https://github.com/Microsoft/PowerStig/wiki/RHEL
-[sqlserver]:                                         https://github.com/Microsoft/PowerStig/wiki/SqlServer
-[ubuntu]:                                            https://github.com/Microsoft/PowerStig/wiki/Ubuntu
-[vsphere]:                                           https://github.com/Microsoft/PowerStig/wiki/Vsphere
-[windowsClient]:                                     https://github.com/Microsoft/PowerStig/wiki/WindowsClient
-[windowsDefender]:                                   https://github.com/Microsoft/PowerStig/wiki/WindowsDefender
-[windowsdnsserver]:                                  https://github.com/Microsoft/PowerStig/wiki/WindowsDnsServer
-[windowsfirewall]:                                   https://github.com/Microsoft/PowerStig/wiki/WindowsFirewall
-[windowsserver]:                                     https://github.com/Microsoft/PowerStig/wiki/WindowsServer
-[Documentation-via-STIG-Checklists]:                 https://github.com/microsoft/PowerStig/wiki/Documentation-via-STIG-Checklists
-[DoD-Root-Certificate-Rules]:                        https://github.com/microsoft/PowerStig/wiki/DoD-Root-Certificate-Rules
-[powerstigarchivelog]:                               https://github.com/Microsoft/PowerStig/wiki/PowerSTIGArchiveLog
-[hardcodedexamples]:                                 https://github.com/Microsoft/PowerStig/wiki/PowerSTIGArchiveLog#HardCodedRule-Examples
-[powerstigwithazureautomation]:                      https://github.com/microsoft/PowerStig/wiki/PowerSTIG-With-Azure-Automation
-[stigcaveats]:                                       https://github.com/Microsoft/PowerStig/wiki/StigCaveats
-[sqlservercaveats]:                                  https://github.com/Microsoft/PowerStig/wiki/StigCaveats#sqlserver-2012
-[DscGettingStarted]:                                 https://github.com/Microsoft/PowerStig/wiki/DscGettingStarted
-[PowerSTIG-&-Desired-State-Configuration-for-Linux]: https://github.com/Microsoft/PowerStig/wiki/PowerSTIG-&-Desired-State-Configuration-for-Linux
-[Backup-and-Revert]:                                 https://github.com/Microsoft/PowerStig/wiki/Backup-and-Revert
-[stigcoveragesummary]:                               https://github.com/Microsoft/PowerStig/wiki/StigCoverageSummary
+  * [WindowsServer-2016-DC-2.10][WindowsServer2016DC210]
+  * [WindowsServer-2016-DC-2.9][WindowsServer2016DC29]
+  * [WindowsServer-2016-MS-2.10][WindowsServer2016MS210]
+  * [WindowsServer-2016-MS-2.9][WindowsServer2016MS29]
+  * [WindowsServer-2019-DC-3.6][WindowsServer2019DC36]
+  * [WindowsServer-2019-DC-3.7][WindowsServer2019DC37]
+  * [WindowsServer-2019-MS-3.6][WindowsServer2019MS36]
+  * [WindowsServer-2019-MS-3.7][WindowsServer2019MS37]
+  * [WindowsServer-2022-DC-2.6][WindowsServer2022DC26]
+  * [WindowsServer-2022-DC-2.7][WindowsServer2022DC27]
+  * [WindowsServer-2022-MS-2.6][WindowsServer2022MS26]
+  * [WindowsServer-2022-MS-2.7][WindowsServer2022MS27]
 [AdobeAcrobatPro21]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatPro-2.1
 [AdobeAcrobatReader16]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatReader-1.6
 [AdobeAcrobatReader21]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatReader-2.1
-[DotNetFramework423]: https://github.com/Microsoft/PowerStig/wiki/DotNetFramework-4-2.3
-[DotNetFramework424]: https://github.com/Microsoft/PowerStig/wiki/DotNetFramework-4-2.4
-[FireFoxAll52]: https://github.com/Microsoft/PowerStig/wiki/FireFox-All-5.2
-[FireFoxAll65]: https://github.com/Microsoft/PowerStig/wiki/FireFox-All-6.5
-[GoogleChrome28]: https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.8
-[GoogleChrome29]: https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.9
-[IISServer100210]: https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-2.10
-[IISServer10029]: https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-2.9
-[IISServer8524]: https://github.com/Microsoft/PowerStig/wiki/IISServer-8.5-2.4
-[IISServer8525]: https://github.com/Microsoft/PowerStig/wiki/IISServer-8.5-2.5
-[IISSite10028]: https://github.com/Microsoft/PowerStig/wiki/IISSite-10.0-2.8
-[IISSite10029]: https://github.com/Microsoft/PowerStig/wiki/IISSite-10.0-2.9
-[IISSite8527]: https://github.com/Microsoft/PowerStig/wiki/IISSite-8.5-2.7
-[IISSite8528]: https://github.com/Microsoft/PowerStig/wiki/IISSite-8.5-2.8
-[InternetExplorer1122]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.2
+[DotNetFramework426]: https://github.com/Microsoft/PowerStig/wiki/DotNetFramework-4-2.6
+[DotNetFramework427]: https://github.com/Microsoft/PowerStig/wiki/DotNetFramework-4-2.7
+[FireFoxAll66]: https://github.com/Microsoft/PowerStig/wiki/FireFox-All-6.6
+[FireFoxAll67]: https://github.com/Microsoft/PowerStig/wiki/FireFox-All-6.7
+[GoogleChrome210]: https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.10
+[GoogleChrome211]: https://github.com/Microsoft/PowerStig/wiki/Google-Chrome-2.11
+[IISServer10035]: https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-3.5
+[IISServer10036]: https://github.com/Microsoft/PowerStig/wiki/IISServer-10.0-3.6
+[IISSite100213]: https://github.com/Microsoft/PowerStig/wiki/IISSite-10.0-2.13
+[IISSite100214]: https://github.com/Microsoft/PowerStig/wiki/IISSite-10.0-2.14
 [InternetExplorer1125]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.5
-[McAfee88VirusScan516]: https://github.com/Microsoft/PowerStig/wiki/McAfee-8.8-VirusScan-5.16
-[MSEdge17]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.7
-[MSEdge18]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-1.8
-[Office365ProPlus211]: https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.11
-[Office365ProPlus212]: https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-2.12
+[InternetExplorer1126]: https://github.com/Microsoft/PowerStig/wiki/InternetExplorer-11-2.6
+[MSEdge23]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-2.3
+[MSEdge24]: https://github.com/Microsoft/PowerStig/wiki/MS-Edge-2.4
+[Office365ProPlus33]: https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-3.3
+[Office365ProPlus34]: https://github.com/Microsoft/PowerStig/wiki/Office-365ProPlus-3.4
 [OfficeAccess201611]: https://github.com/Microsoft/PowerStig/wiki/Office-Access2016-1.1
-[OfficeExcel201317]: https://github.com/Microsoft/PowerStig/wiki/Office-Excel2013-1.7
+[OfficeAccess201621]: https://github.com/Microsoft/PowerStig/wiki/Office-Access2016-2.1
 [OfficeExcel201612]: https://github.com/Microsoft/PowerStig/wiki/Office-Excel2016-1.2
+[OfficeExcel201622]: https://github.com/Microsoft/PowerStig/wiki/Office-Excel2016-2.2
 [OfficeOneNote201612]: https://github.com/Microsoft/PowerStig/wiki/Office-OneNote2016-1.2
-[OfficeOutlook2013112]: https://github.com/Microsoft/PowerStig/wiki/Office-Outlook2013-1.12
-[OfficeOutlook2013113]: https://github.com/Microsoft/PowerStig/wiki/Office-Outlook2013-1.13
-[OfficeOutlook201622]: https://github.com/Microsoft/PowerStig/wiki/Office-Outlook2016-2.2
+[OfficeOneNote201621]: https://github.com/Microsoft/PowerStig/wiki/Office-OneNote2016-2.1
 [OfficeOutlook201623]: https://github.com/Microsoft/PowerStig/wiki/Office-Outlook2016-2.3
-[OfficePowerPoint201316]: https://github.com/Microsoft/PowerStig/wiki/Office-PowerPoint2013-1.6
+[OfficeOutlook201624]: https://github.com/Microsoft/PowerStig/wiki/Office-Outlook2016-2.4
 [OfficePowerPoint201611]: https://github.com/Microsoft/PowerStig/wiki/Office-PowerPoint2016-1.1
+[OfficePowerPoint201621]: https://github.com/Microsoft/PowerStig/wiki/Office-PowerPoint2016-2.1
 [OfficePublisher201613]: https://github.com/Microsoft/PowerStig/wiki/Office-Publisher2016-1.3
+[OfficePublisher201621]: https://github.com/Microsoft/PowerStig/wiki/Office-Publisher2016-2.1
 [OfficeSkype201611]: https://github.com/Microsoft/PowerStig/wiki/Office-Skype2016-1.1
-[OfficeSystem201319]: https://github.com/Microsoft/PowerStig/wiki/Office-System2013-1.9
-[OfficeSystem201321]: https://github.com/Microsoft/PowerStig/wiki/Office-System2013-2.1
-[OfficeSystem201622]: https://github.com/Microsoft/PowerStig/wiki/Office-System2016-2.2
-[OfficeSystem201623]: https://github.com/Microsoft/PowerStig/wiki/Office-System2016-2.3
-[OfficeVisio201314]: https://github.com/Microsoft/PowerStig/wiki/Office-Visio2013-1.4
-[OfficeWord201316]: https://github.com/Microsoft/PowerStig/wiki/Office-Word2013-1.6
+[OfficeSkype201621]: https://github.com/Microsoft/PowerStig/wiki/Office-Skype2016-2.1
+[OfficeSystem201624]: https://github.com/Microsoft/PowerStig/wiki/Office-System2016-2.4
+[OfficeSystem201625]: https://github.com/Microsoft/PowerStig/wiki/Office-System2016-2.5
 [OfficeWord201611]: https://github.com/Microsoft/PowerStig/wiki/Office-Word2016-1.1
-[OracleJRE815]: https://github.com/Microsoft/PowerStig/wiki/OracleJRE-8-1.5
-[OracleJRE821]: https://github.com/Microsoft/PowerStig/wiki/OracleJRE-8-2.1
-[RHEL7313]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.13
+[OfficeWord201621]: https://github.com/Microsoft/PowerStig/wiki/Office-Word2016-2.1
+[OracleLinux823]: https://github.com/Microsoft/PowerStig/wiki/OracleLinux-8-2.3
+[OracleLinux824]: https://github.com/Microsoft/PowerStig/wiki/OracleLinux-8-2.4
+[OracleLinux911]: https://github.com/Microsoft/PowerStig/wiki/OracleLinux-9-1.1
 [RHEL7314]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.14
-[SqlServer2012Database119]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Database-1.19
-[SqlServer2012Database120]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Database-1.20
-[SqlServer2012Instance119]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Instance-1.19
-[SqlServer2012Instance120]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2012-Instance-1.20
-[SqlServer2016Instance211]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.11
-[SqlServer2016Instance212]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-2.12
-[Ubuntu1804213]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.13
+[RHEL7315]: https://github.com/Microsoft/PowerStig/wiki/RHEL-7-3.15
+[RHEL923]: https://github.com/Microsoft/PowerStig/wiki/RHEL-9-2.3
+[RHEL927]: https://github.com/Microsoft/PowerStig/wiki/RHEL-9-2.7
+[SqlServer2016Instance35]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-3.5
+[SqlServer2016Instance36]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2016-Instance-3.6
+[SqlServer2022Instance12]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2022-Instance-1.2
+[SqlServer2022Instance13]: https://github.com/Microsoft/PowerStig/wiki/SqlServer-2022-Instance-1.3
 [Ubuntu1804214]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.14
-[Vsphere6522]: https://github.com/Microsoft/PowerStig/wiki/Vsphere-6.5-2.2
-[Vsphere6523]: https://github.com/Microsoft/PowerStig/wiki/Vsphere-6.5-2.3
-[WindowsClient1028]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-10-2.8
-[WindowsClient1029]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-10-2.9
-[WindowsClient1115]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-11-1.5
-[WindowsClient1116]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-11-1.6
-[WindowsDefenderAll23]: https://github.com/Microsoft/PowerStig/wiki/WindowsDefender-All-2.3
-[WindowsDefenderAll24]: https://github.com/Microsoft/PowerStig/wiki/WindowsDefender-All-2.4
-[WindowsDnsServer2012R224]: https://github.com/Microsoft/PowerStig/wiki/WindowsDnsServer-2012R2-2.4
+[Ubuntu1804215]: https://github.com/Microsoft/PowerStig/wiki/Ubuntu-18.04-2.15
+[WindowsClient1035]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-10-3.5
+[WindowsClient1036]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-10-3.6
+[WindowsClient1125]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-11-2.5
+[WindowsClient1126]: https://github.com/Microsoft/PowerStig/wiki/WindowsClient-11-2.6
+[WindowsDefenderAll26]: https://github.com/Microsoft/PowerStig/wiki/WindowsDefender-All-2.6
+[WindowsDefenderAll27]: https://github.com/Microsoft/PowerStig/wiki/WindowsDefender-All-2.7
 [WindowsDnsServer2012R225]: https://github.com/Microsoft/PowerStig/wiki/WindowsDnsServer-2012R2-2.5
+[WindowsDnsServer2012R227]: https://github.com/Microsoft/PowerStig/wiki/WindowsDnsServer-2012R2-2.7
 [WindowsFirewallAll21]: https://github.com/Microsoft/PowerStig/wiki/WindowsFirewall-All-2.1
 [WindowsFirewallAll22]: https://github.com/Microsoft/PowerStig/wiki/WindowsFirewall-All-2.2
-[WindowsServer2012R2DC33]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2012R2-DC-3.3
-[WindowsServer2012R2DC34]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2012R2-DC-3.4
-[WindowsServer2012R2MS33]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2012R2-MS-3.3
-[WindowsServer2012R2MS34]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2012R2-MS-3.4
-[WindowsServer2016DC27]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-DC-2.7
-[WindowsServer2016DC28]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-DC-2.8
-[WindowsServer2016MS27]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-MS-2.7
-[WindowsServer2016MS28]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-MS-2.8
-[WindowsServer2019DC28]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-DC-2.8
-[WindowsServer2019DC29]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-DC-2.9
-[WindowsServer2019MS28]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-MS-2.8
-[WindowsServer2019MS29]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-MS-2.9
-[WindowsServer2022DC14]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-DC-1.4
-[WindowsServer2022DC15]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-DC-1.5
-[WindowsServer2022MS14]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-1.4
-[WindowsServer2022MS15]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-1.5
+[WindowsServer2016DC210]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-DC-2.10
+[WindowsServer2016DC29]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-DC-2.9
+[WindowsServer2016MS210]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-MS-2.10
+[WindowsServer2016MS29]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2016-MS-2.9
+[WindowsServer2019DC36]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-DC-3.6
+[WindowsServer2019DC37]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-DC-3.7
+[WindowsServer2019MS36]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-MS-3.6
+[WindowsServer2019MS37]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2019-MS-3.7
+[WindowsServer2022DC26]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-DC-2.6
+[WindowsServer2022DC27]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-DC-2.7
+[WindowsServer2022MS26]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-2.6
+[WindowsServer2022MS27]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-2.7
