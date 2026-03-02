@@ -5,9 +5,14 @@
 * [Customizing Individual Rules][CustomizingRules]
 * [Organizational Settings][orgSettings]
 * [Applying MOFs][Applying-Mofs]
+* [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
+* [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
+* [Backup and Revert Settings][Backup-and-Revert]
+* [PowerSTIG Archive Log][powerstigarchivelog]
+* [HardCodedRule Examples][hardcodedexamples]
 
 * <details>
-  <summary>Composite Resources</summary>
+  <summary><a href="https://github.com/microsoft/PowerStig/wiki/CompositeResources">Composite Resources</a></summary>
 
   * [Adobe][adobe]
   * [Chrome][chrome]
@@ -29,11 +34,10 @@
   * [WindowsDnsServer][windowsdnsserver]
   * [WindowsFirewall][windowsfirewall]
   * [WindowsServer][windowsserver]
-
   </details>
 
 * <details>
-  <summary>Stig Coverage</summary>
+  <summary><a href="https://github.com/microsoft/PowerStig/wiki/StigCoverageSummary">Stig Coverage</a></summary>
 
   * [Stig Coverage Summary][StigCoverageSummary]
   * [Adobe-AcrobatPro-2.1][AdobeAcrobatPro21]
@@ -108,6 +112,7 @@
   * [WindowsServer-2022-DC-2.7][WindowsServer2022DC27]
   * [WindowsServer-2022-MS-2.6][WindowsServer2022MS26]
   * [WindowsServer-2022-MS-2.7][WindowsServer2022MS27]
+  </details>
   
   [AdobeAcrobatPro21]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatPro-2.1
   [AdobeAcrobatReader16]: https://github.com/Microsoft/PowerStig/wiki/Adobe-AcrobatReader-1.6
@@ -181,14 +186,6 @@
   [WindowsServer2022DC27]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-DC-2.7
   [WindowsServer2022MS26]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-2.6
   [WindowsServer2022MS27]: https://github.com/Microsoft/PowerStig/wiki/WindowsServer-2022-MS-2.7
-
-  </details>
-
-* [Documentation via STIG Checklists][Documentation-via-STIG-Checklists]
-* [DoD Root Certificate Rules][DoD-Root-Certificate-Rules]
-* [Backup and Revert Settings][Backup-and-Revert]
-* [PowerSTIG Archive Log][powerstigarchivelog]
-* [HardCodedRule Examples][hardcodedexamples]
 
 [CompositeResources]:                                https://github.com/microsoft/PowerStig/wiki/CompositeResources
 [StigCoverageSummary]:                               https://github.com/microsoft/PowerStig/wiki/stigcoveragesummary      
