@@ -1,7 +1,8 @@
 # PowerStig
 
 * [Home][home]
-* [Customizing Rules][CustomizingRules]
+* [Working With PowerSTIG Composite Resources][CompositeResources]
+* [Customizing Individual Rules][CustomizingRules]
 * [Organizational Settings][orgSettings]
 * [Applying MOFs][Applying-Mofs]
 * Composite Resources
@@ -32,7 +33,7 @@
 * [PowerSTIG Archive Log][powerstigarchivelog]
   * [HardCodedRule Examples][hardcodedexamples]
 
-
+[CompositeResources]:                                https://github.com/microsoft/PowerStig/wiki/CompositeResources
 [StigCoverageSummary]:                               https://github.com/microsoft/PowerStig/wiki/stigcoveragesummary      
 [Applying-Mofs]:                                     https://github.com/Microsoft/PowerStig/wiki/ApplyingMofToEndpoints
 [orgSettings]:                                       https://github.com/Microsoft/PowerStig/wiki/WhatAreOrganizationalSettings

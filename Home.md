@@ -2,10 +2,11 @@
 
 **PowerSTIG** is a PowerShell module published to the PowerShell Gallery and updated on a quarterly cadence. It provides **PowerShell DSC composite resources** for applying **DISA STIG security baselines**.
 
-When you use PowerSTIG, you work with high-level DSC resources (for example, `WindowsClient`, `DotNetFramework`, `Edge`) instead of manually authoring individual STIG rules.
+When you use PowerSTIG, you work with high-level DSC resources (for example, `WindowsClient`, `DotNetFramework`, and `Edge`) instead of authoring individual STIG rules by hand. For example, to secure a Microsoft Server 2022 endpoint, you can apply the Server 2022 PowerSTIG DSC resource in a simple configuration file that, when compiled, produces hundreds of security settings that can be applied to one or many machines.
 
 ## Learn More
 
+#### Microsoft Learning Resources
 - [What is a PowerShell Module](https://learn.microsoft.com/en-us/powershell/scripting/developer/module/understanding-a-windows-powershell-module?view=powershell-7.5)
 - [What is a PowerShell DSC Resource (v2)](https://learn.microsoft.com/en-us/powershell/dsc/concepts/resources/overview?view=dsc-3.0)
 - [What is a Composite Resource](https://learn.microsoft.com/en-us/powershell/dsc/resources/authoringresourcecomposite?view=dsc-1.1)
@@ -36,7 +37,7 @@ PowerSTIG is published on [PowerShell Gallery](https://www.powershellgallery.com
     Get-DscResource -Module PowerStig
     ```
 
-Once installed, you can compile DSC configurations that reference PowerSTIG resources.
+Once installed, you can author and compile DSC configurations that reference PowerSTIG resources.
 
 ### Install Screenshots
 
