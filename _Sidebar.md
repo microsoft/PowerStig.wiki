@@ -37,7 +37,7 @@
   </details>
 
 <details>
-  <summary><a href="https://github.com/microsoft/PowerStig/wiki/StigCoverageSummary">Stig Coverage</a></summary>
+  <summary><a href="https://github.com/microsoft/PowerStig/wiki/StigCoverageSummary">Stig Coverage (Products PowerSTIG supports)</a></summary>
 
   * [Stig Coverage Summary][StigCoverageSummary]
   * [Adobe-AcrobatPro-2.1][AdobeAcrobatPro21]
