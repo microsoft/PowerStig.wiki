@@ -22,6 +22,14 @@ Configuration PowerStig
 
 . PowerStig -OutputPath "c:\class\mof"
 ```
+- Configuration: Required DSC keyword that starts a configuration definition.
+- PowerStig: Arbitrary name of the configuration; you run this name to compile MOF output.
+- Import-DscResource: Imports the DSC resources your configuration uses; the module version should match the PowerSTIG version installed.
+- WindowsClient: The DSC resource type used in this configuration; one resource can produce many automated STIG rule settings.
+- 11Baseline: Resource instance name (a label you choose for this specific resource block).
+- StigVersion: The STIG release version to apply (for example, 2.5).
+- OsVersion: The target OS version for the selected STIG data (for example, 11).
+- . PowerStig -OutputPath c:\someFolder: Invokes the configuration and writes compiled MOF files to the output path.
 
 This compiles a MOF file to the output path. The MOF can then be applied to enforce the selected STIG baseline.
 
@@ -97,7 +105,7 @@ When the configuration runs:
 
 1. PowerShell compiles the configuration.
 2. A MOF file is generated (`localhost.mof` or `<NodeName>.mof`).
-3. DSC applies the resulting resource definitions to the target node.
+3. This MOF file can then be applied to endpoints, see [Applying MOFs](ApplyingMofToEndpoint) for more info.
 
 ## Example Configuration (with `Node` and `PSDscResources`)
 
@@ -122,7 +130,7 @@ Configuration PowerStig
 
 Two notable items in this example:
 
-- `PSDscResources` provides standard DSC resources and is only needed when your configuration uses them.
+- `PSDscResources` provides standard DSC resources and is only needed when your configuration uses them.  Standard DSC resources would include items like Registry, WindowsFeature, File, etc.
 - `Node {}` defines the target node and controls MOF naming (`localhost.mof` or `<NodeName>.mof`).
 
 ## Processed STIG Data and MOF Generation
