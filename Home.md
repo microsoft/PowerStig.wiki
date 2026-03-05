@@ -11,7 +11,7 @@ When you use PowerSTIG, you work with high-level DSC resources (for example, `Wi
 - [What is a PowerShell DSC Resource (v2)](https://learn.microsoft.com/en-us/powershell/dsc/concepts/resources/overview?view=dsc-3.0)
 - [What is a Composite Resource](https://learn.microsoft.com/en-us/powershell/dsc/resources/authoringresourcecomposite?view=dsc-1.1)
 
-## Install PowerSTIG
+## Installing PowerSTIG
 
 PowerSTIG is published on [PowerShell Gallery](https://www.powershellgallery.com).
 
@@ -78,7 +78,7 @@ Configuration PowerStig
 
 This compiles a MOF file to the output path. The MOF can then be applied to enforce the selected STIG baseline.
 
-You can include multiple resources in one configuration (for example, WindowsClient + Edge + Adobe).
+You can include multiple resources in one configuration (for example, WindowsClient + Edge + Adobe). This single configuration generates settings for each applicable V-xxxxxx rule across the selected DISA STIGs. For example, the Windows 11 STIG has a few hundred rules, and this approach automates most of them.
 
 ## MOF Inspection Tool
 
