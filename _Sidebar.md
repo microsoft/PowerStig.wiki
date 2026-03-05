@@ -11,7 +11,7 @@
 * [PowerSTIG Archive Log][powerstigarchivelog]
 * [HardCodedRule Examples][hardcodedexamples]
 
-<details>
+* <details>
   <summary><a href="https://github.com/microsoft/PowerStig/wiki/CompositeResources">Composite Resources</a></summary>
 
   * [Adobe][adobe]
@@ -36,7 +36,7 @@
   * [WindowsServer][windowsserver]
   </details>
 
-<details>
+* <details>
   <summary><a href="https://github.com/microsoft/PowerStig/wiki/StigCoverageSummary">Stig Coverage (Products PowerSTIG supports)</a></summary>
 
   * [Stig Coverage Summary][StigCoverageSummary]
