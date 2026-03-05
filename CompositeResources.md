@@ -2,7 +2,7 @@
 
 This page explains how PowerSTIG composite resources map to DISA STIG content and how those resources compile into MOF files.
 
-Each supported product in PowerSTIG is represented by a DSC composite resource.
+Each supported product in PowerSTIG is represented by a DSC composite resource. For a list of supported products, see [Supported STIGs](SupportedStigs)
 
 For example, support for the **Windows 11 Client STIG** is exposed through the **`WindowsClient`** resource.
 
@@ -22,6 +22,9 @@ Configuration PowerStig
 
 . PowerStig -OutputPath "c:\class\mof"
 ```
+
+The following list explains each part of the example configuration and compile command.
+
 - Configuration: Required DSC keyword that starts a configuration definition.
 - PowerStig: Arbitrary name of the configuration; you run this name to compile MOF output.
 - Import-DscResource: Imports the DSC resources your configuration uses; the module version should match the PowerSTIG version installed.
@@ -29,11 +32,11 @@ Configuration PowerStig
 - 11Baseline: Resource instance name (a label you choose for this specific resource block).
 - StigVersion: The STIG release version to apply (for example, 2.5).
 - OsVersion: The target OS version for the selected STIG data (for example, 11).
-- . PowerStig -OutputPath c:\someFolder: Invokes the configuration and writes compiled MOF files to the output path.
+- `. PowerStig -OutputPath c:\someFolder`: Runs the configuration and writes compiled MOF files to the specified output path. The leading `.` is required.
 
-This compiles a MOF file to the output path. The MOF can then be applied to enforce the selected STIG baseline.
+The above script compiles a MOF file to the output path. The MOF file can then be applied to enforce the included STIG baseline.  To see how to apply a MOF file to an endpoint, see [Applying Configurations](ApplyingConfigurations)
 
-You can include multiple resources in one configuration (for example, WindowsClient + Edge + Adobe).
+You can include multiple DSC resources in one configuration (for example, WindowsClient, Edge, and Adobe). You can also mix PowerSTIG composite resources (such as WindowsClient) with built-in PowerShell DSC resources (such as Registry).
 
 ## MOF Inspection Tool
 

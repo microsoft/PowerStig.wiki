@@ -1,7 +1,8 @@
 # PowerStig
 
 * [Home][home]
-* [Working With PowerSTIG Composite Resources][CompositeResources]
+* [Use PowerSTIG Composite Resources][CompositeResources]
+* [Manage PowerSTIG Versions][versionInfo]
 * [Customizing Individual Rules][CustomizingRules]
 * [Organizational Settings][orgSettings]
 * [Applying MOFs][Applying-Mofs]
@@ -211,6 +212,7 @@
 [sqlserver]:                                         https://github.com/Microsoft/PowerStig/wiki/SqlServer
 [ubuntu]:                                            https://github.com/Microsoft/PowerStig/wiki/Ubuntu
 [vsphere]:                                           https://github.com/Microsoft/PowerStig/wiki/Vsphere
+[versionInfo]:                                       https://github.com/Microsoft/PowerStig/wiki/GetVersionInfo
 [windowsClient]:                                     https://github.com/Microsoft/PowerStig/wiki/WindowsClient
 [windowsDefender]:                                   https://github.com/Microsoft/PowerStig/wiki/WindowsDefender
 [windowsdnsserver]:                                  https://github.com/Microsoft/PowerStig/wiki/WindowsDnsServer

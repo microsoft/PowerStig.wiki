@@ -39,7 +39,7 @@ Configuration myConfig
 
 The above script assumes you have a c:\temp directory and that you have PowerSTIG installed.
 
-Copy and paste the above configuration scipt into the PowerShell ISE or any IDE that supports PowerShell, and run it.  The result will be a .mof file named localhost.mof that contains a number of rules based on the DSC resources that are automated.
+Copy and paste the above configuration scipt into the PowerShell ISE or any IDE that supports PowerShell, and run it.  The result will be a .mof file named localhost.mof that contains a number of rules based on the DSC resources (products) referenced.
 
 Below is a configuration that includes the version of the STIG you are using to configure your endpoint.  To find out how to determine version/s you have available, see [GetVersionInfo](GetVersionInfo)
 ```powershell
